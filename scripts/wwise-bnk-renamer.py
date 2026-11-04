@@ -3,10 +3,12 @@
 
 import glob, os, struct
 
-force_internal_id = True #use internal data to get bank ID rathen than filename
+rename_internal_id = False #renames to internal ID, for bad extractors
+force_internal_id = False #use internal data to get bank ID rathen than filename
 undo_rename = False
 unused_dir = 'unused'
 dupe_dir = 'dupe'
+
 
 def fnv(name):
     namebytes = bytes(name.lower(), 'UTF-8')
@@ -18,8 +20,8 @@ def fnv(name):
         hash = hash & 0xFFFFFFFF #python clamp
     return hash
 
-def main():
 
+def main():
     names = {}
     try:
         with open("wwnames.txt", 'r') as infile:
@@ -35,7 +37,7 @@ def main():
                 names[key] = line
     except:
         print("can't open wwnames.txt")
-        return
+        #return
 
     files = glob.glob("*.bnk")
 
@@ -49,7 +51,7 @@ def main():
                 continue
             name = '%s' % (fnv(basefile))
 
-        elif force_internal_id:
+        elif force_internal_id or rename_internal_id:
             with open(file, 'rb') as f:
                 data = f.read(0x100)
             if data[0:4] != b'BKHD':
@@ -61,9 +63,12 @@ def main():
             else:
                 internal_id, = struct.unpack_from('<I', data, 0x0c)
 
-            key = internal_id
-            name = names.get(key)
-                
+            if rename_internal_id:
+                name = "%u" % (internal_id)
+            else:
+                key = internal_id
+                name = names.get(key)
+
         else:
             if not basefile.isnumeric():
                 continue
@@ -74,7 +79,7 @@ def main():
             continue
         file_new = file.replace(basefile, name)
 
-        #print(file, file_new)
+        print(file, file_new)
         try:
             os.rename(file, file_new)
         except:
