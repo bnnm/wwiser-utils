@@ -1,0 +1,2646 @@
+
+### BANK NAMES
+Ambient
+BattleSFX
+BGM
+BGM_Battle
+BGM_Dungeon
+BGM_Other
+Dungeon_SakuraRoom_DepthEffect_Delete
+Dungeon_SquareMove
+DungeonSFX
+E02_Ninja_Break
+E02_Ninja_ContinusSlash_01
+E02_Ninja_ContinusSlash_02
+E03_BladeMusha_Enchanted_SlashShoot_01
+E03_BladeMusha_Enchanted_SlashShoot_02
+E03_BladeMusha_Enchanted_SweepSlash
+E03_BladeMusha_Enchanted_Thrust
+E03_BladeMusha_FootStep
+E03_BladeMusha_SlashShoot_Effect_01
+E03_BladeMusha_SlashShoot_Effect_02
+E03_Musha_CounterStance
+E03_ShieldMusha_Damage
+E03_ShieldMusha_Dead
+E03_ShieldMusha_DefenceCycle
+E03_ShieldMusha_DefenceEnd
+E03_ShieldMusha_DefenceStart
+E03_ShieldMusha_ShieldBash
+E03_ShieldMusha_ShieldOff
+E03_ShieldMusha_ShieldUp
+E03_ShieldMusha_Slash
+E03_ShieldMusha_Squeeze
+E04_Gajumaru_Breath_Effect
+E04_Gajumaru_Damage_02
+E04_Gajumaru_Fireball_Effect
+E04_Gajumaru_Footstep
+E04_Gajumaru_MegaBreath_Effect
+E04_Gajumaru_RushScratch_Body
+E04_Gajumaru_RushScratch_Effect
+E04_Gajumaru_Scratch1_02
+E04_Gajumaru_Scratch5_01
+E04_Gajumaru_Scratch5_02
+E04_Gajumaru_Scratch5_03
+E04_Gajumaru_Scratch5_04
+E04_Gajumaru_Scratch5_05
+E04_Gajumaru_SideStepLeft
+E04_Gajumaru_SideStepRight
+E04_Gajumaru_Step_02
+E05_Sorcerer_Break
+E05_Sorcerer_Damage
+E05_Sorcerer_Dead
+E05_Sorcerer_Enchant
+E05_Sorcerer_Magic_Fire_Wave_lp
+E05_Sorcerer_Magic_Ice_Wave_lp
+E05_Sorcerer_Magic_Thunder_Wave_lp
+E05_Sorcerer_MagicChargeFire
+E05_Sorcerer_MagicChargeIce
+E05_Sorcerer_MagicChargeThunder
+E05_Sorcerer_MagicShootFire
+E05_Sorcerer_MagicShootIce
+E05_Sorcerer_MagicShootThunder
+E05_Sorcerer_Melee
+E05_Sorcerer_Squeeze
+E05_Sorcerer_Warp
+E06_Boar_Break
+E06_Boar_Damage
+E06_Boar_Dead
+E06_Boar_Melee
+E06_Boar_Prepare
+E06_Boar_RushFalter
+E06_Boar_RushLoop
+E06_Boar_RushStart
+E06_Boar_RushStop
+E06_Boar_Squeeze
+E06_Boar_TurningRush
+E07_Rat_Bite
+E07_Rat_Break
+E07_Rat_Damage
+E07_Rat_Dead
+E07_Rat_LookAround
+E07_Rat_SelfBomb
+E07_Rat_Squeeze
+E08_Goblin_Break
+E08_Goblin_CallReinforcement
+E08_Goblin_Damage
+E08_Goblin_Dead
+E08_Goblin_Melee
+E08_Goblin_Order
+E08_Goblin_RecieveOrder
+E08_Goblin_Squeeze
+E08_Goblin_SwingCharge
+E08_Goblin_Taunt
+E08_Goblin_ThrowBomb
+E09_Archer_AttackAlert
+E09_Archer_BackStep
+E09_Archer_BackStepShoot
+E09_Archer_BowMelee
+E09_Archer_BowMelee2
+E09_Archer_BowShoot_Prepare
+E09_Archer_BowShoot_Shoot
+E09_Archer_Break
+E09_Archer_Damage
+E09_Archer_Dead
+E09_Archer_HeavyShoot
+E09_Archer_HeavyShoot_Charge
+E09_Archer_HeavyShoot_Shoot
+E09_Archer_RapidShoot
+E09_Archer_Shoot
+E09_Archer_SideStep
+E09_Archer_SideStepShoot
+E09_Archer_Squeeze
+E10_Oni_Break
+E10_Oni_Damage
+E10_Oni_Dead
+E10_Oni_IaiSlash
+E10_Oni_JumpAttack
+E10_Oni_Reinforce
+E10_Oni_ShowUp
+E10_Oni_SlashCombo
+E10_Oni_Squeeze
+E10_Oni_Warp
+E11_Dokuro_ArmSwing
+E11_Dokuro_Boomerang
+E11_Dokuro_Break
+E11_Dokuro_ContinuousSlam
+E11_Dokuro_Damage
+E11_Dokuro_DarkExplosion
+E11_Dokuro_DarkField
+E11_Dokuro_DarkFog
+E11_Dokuro_Dead
+E11_Dokuro_GroundSlam
+E11_Dokuro_ShowUp
+E11_Dokuro_SnakeStep
+E11_Dokuro_SoulShoot
+E11_Dokuro_Squeeze
+E12_Karakuri_Break
+E12_Karakuri_CounterReady
+E12_Karakuri_CounterSlash
+E12_Karakuri_Damage
+E12_Karakuri_Dead
+E12_Karakuri_DoubleSlash
+E12_Karakuri_EtherMissile
+E12_Karakuri_LaserRapid
+E12_Karakuri_LaserShot
+E12_Karakuri_LaserSweep
+E12_Karakuri_MoveSpinSlash
+E12_Karakuri_MultiSlash
+E12_Karakuri_RushAttack
+E12_Karakuri_SelfHeal
+E12_Karakuri_ShowUp
+E12_Karakuri_SideSlash
+E12_Karakuri_SpinSlash
+E12_Karakuri_Squeeze
+E12_Karakuri_Step
+E13_Yukionna_BackJumpSlash
+E13_Yukionna_Break
+E13_Yukionna_Damage
+E13_Yukionna_Dead
+E13_Yukionna_IceObject
+E13_Yukionna_IcicleAttack
+E13_Yukionna_MagicShoot
+E13_Yukionna_RotarySlash
+E13_Yukionna_ShowUp
+E13_Yukionna_SideStep
+E13_Yukionna_SlashUp
+E13_Yukionna_Special_Start
+E13_Yukionna_SpecialAttack1
+E13_Yukionna_SpecialAttack2
+E13_Yukionna_SpecialSet
+E13_Yukionna_Squeeze
+E13_Yukionna_Warp
+E_BigSlime_Atk01_hit
+E_BigSlime_Dead
+E_BigSlime_Move
+E_BigSlime_Shrink
+E_BigSlime_Squeeze
+E_BigSlime_WaitAndSee
+E_Slime_Atk01
+E_Slime_Atk01_hit
+E_Slime_Atk02
+E_Slime_Atk02_hit
+E_Slime_Yellow_Move
+Enemy_Archer
+Enemy_BigSlimeSEs
+Enemy_Boar
+Enemy_Dokuro
+Enemy_Gajumaru
+Enemy_Goblin
+Enemy_Karakuri
+Enemy_Musha
+Enemy_Ninja
+Enemy_Oni
+Enemy_Rat
+Enemy_SlimeSEs
+Enemy_Sorcerer
+Enemy_Yukionna
+General_Checkbox_Off
+General_Checkbox_On
+General_Page_Next
+General_Tutorial_Window_Open
+General_Window_Close
+General_Window_Open
+GeneralSFX
+Init
+Lobby_ModeSelect_02
+LobbySFX
+New_Event
+New_Event_12
+New_Event_13
+New_Event_14
+New_Event_15
+Play_BGM
+Play_Retla_Arts050_Hyouha_Cast
+Play_Retla_Arts050_Hyouha_Wave_lp
+Play_Retla_Arts051_Enha_Cast
+Play_Retla_Arts051_Enha_Wave_lp
+Play_Retla_Arts052_Raiha_Cast
+Play_Retla_Arts052_Raiha_Wave_lp
+Play_Retla_Arts070_Hekireki_Circle_lp
+Play_Retla_Arts070_Hekireki_Sphere
+Play_Retla_Arts070_Hekireki_Step
+Play_Retla_Arts071_Meirei_Circle_lp
+Play_Retla_Arts071_Meirei_Sphere
+Play_Retla_Arts071_Meirei_Step
+Play_Retla_Arts072_Touketsu_Circle_lp
+Play_Retla_Arts072_Touketsu_Sphere
+Play_Retla_Arts072_Touketsu_Step
+Play_Retla_Arts080_Onibi_Fireball_lp
+Play_Retla_Arts080_Onibi_Jump
+Play_Retla_Arts081_Muhyou_Iceball_lp
+Play_Retla_Arts081_Muhyou_Jump
+Play_Retla_Arts082_Raijin_Jump
+Play_Retla_Arts082_Raijin_Thunderball_lp
+Play_Retla_Arts090_Kerihibana_Explosion
+Play_Retla_Arts090_Kerihibana_Kick
+Play_Retla_Arts091_Senkou_Explosion
+Play_Retla_Arts091_Senkou_Kick
+Play_Retla_Arts100_Fuujin_Jump
+Play_Retla_Arts100_Fuujin_Storm
+Play_Retla_Arts101_Fuujinengeki_Jump
+Play_Retla_Arts101_Fuujinengeki_Storm
+Play_Retla_Arts102_Seirangeki_Jump
+Play_Retla_Arts102_Seirangeki_Storm
+ResetVolumes
+Retla_Arts001_Goumei
+Retla_Arts001_Goumei_Ground
+Retla_Arts011_Meikou
+Retla_Arts011_Meikou_02
+Retla_Arts012_Ensen
+Retla_Arts012_Ensen_02
+Retla_Arts021_Hyousou
+Retla_Arts021_Hyousou_Ground
+Retla_Arts022_Raisou
+Retla_Arts022_Raisou_Ground
+Retla_Arts031_Enbu
+Retla_Arts032_Hyouka
+Retla_Arts041_Shingetsu
+Retla_Arts042_Zero
+Retla_Arts043_Utsuro
+Retla_Arts050_Hyouha
+Retla_Arts050_Hyouha_Cast
+Retla_Arts050_Hyouha_Wave_lp
+Retla_Arts051_Enha
+Retla_Arts051_Enha_Cast
+Retla_Arts051_Enha_Wave_lp
+Retla_Arts052_Raiha
+Retla_Arts052_Raiha_Cast
+Retla_Arts052_Raiha_Wave_lp
+Retla_Arts061_Kikoukaikyaku
+Retla_Arts062_Gouraikaikyaku
+Retla_Arts063_Mettsui
+Retla_Arts070_Hekireki
+Retla_Arts070_Hekireki_Circle_lp
+Retla_Arts070_Hekireki_Sphere
+Retla_Arts070_Hekireki_Step
+Retla_Arts071_Meirei
+Retla_Arts071_Meirei_Circle_lp
+Retla_Arts071_Meirei_Sphere
+Retla_Arts071_Meirei_Step
+Retla_Arts072_Touketsu
+Retla_Arts072_Touketsu_Circle_lp
+Retla_Arts072_Touketsu_Sphere
+Retla_Arts072_Touketsu_Step
+Retla_Arts080_Onibi
+Retla_Arts080_Onibi_Fireball_lp
+Retla_Arts080_Onibi_Jump
+Retla_Arts081_Muhyou
+Retla_Arts081_Muhyou_Iceball_lp
+Retla_Arts081_Muhyou_Jump
+Retla_Arts082_Raijin
+Retla_Arts082_Raijin_Jump
+Retla_Arts082_Raijin_Thunderball_lp
+Retla_Arts090_Kerihibana
+Retla_Arts090_Kerihibana_Explosion
+Retla_Arts090_Kerihibana_Kick
+Retla_Arts091_Senkou
+Retla_Arts091_Senkou_Explosion
+Retla_Arts091_Senkou_Kick
+Retla_Arts100_Fuujin
+Retla_Arts100_Fuujin_Jump
+Retla_Arts100_Fuujin_Storm
+Retla_Arts101_Fuujinengeki
+Retla_Arts101_Fuujinengeki_Jump
+Retla_Arts101_Fuujinengeki_Storm
+Retla_Arts102_Seirangeki
+Retla_Arts102_Seirangeki_Jump
+Retla_Arts102_Seirangeki_Storm
+Retla_Mtn01_Walk
+Retla_Mtn02_Step_Just
+Retla_Mtn03_SideStep
+Retla_Mtn04_Damaged02
+Retla_Mtn04_Damaged03
+Retla_Mtn05_Down02
+Retla_Mtn05_Down03
+Retla_Mtn06_Shiled01_Blocked
+Retla_Mtn06_Shiled02_Blocked_Just
+Retla_Mtn06_Shiled03_Shield_Burst
+Retla_Mtn06_Shiled04_Shield_Off
+RetlaSEs
+Sys_Battle_Start03
+Sys_Battle_Start04
+Sys_Battle_Start05
+Sys_Battle_Victory03
+Sys_Battle_Victory04
+Sys_Battle_VictoryBoss01
+Sys_Battle_VictoryBoss02
+Sys_Battle_VictoryBoss03
+Sys_Enemy_Defeat01
+Sys_Enemy_Defeat02
+Sys_Enemy_Defeat03
+Sys_Enemy_Hit_Dark_01
+Sys_Enemy_Hit_Dark_02
+Sys_Enemy_Hit_Fire_01
+Sys_Enemy_Hit_Fire_02
+Sys_Enemy_Hit_Ice_01
+Sys_Enemy_Hit_Ice_02
+Sys_Enemy_Hit_Impact_01
+Sys_Enemy_Hit_Impact_02
+Sys_Enemy_Hit_Light_01
+Sys_Enemy_Hit_Light_02
+Sys_Enemy_Hit_Slash_01
+Sys_Enemy_Hit_Slash_02
+Sys_Enemy_Hit_Thunder_01
+Sys_Enemy_Hit_Thunder_02
+Sys_LockOn_Acquire
+Sys_LockOn_Release
+Sys_LockOn_SwitchTarget
+Sys_OVA_Lev02_Activation
+Sys_OVA_Lev03_Activation
+Sys_OVT_Lev02_Activation
+Sys_OVT_Lev03_Activation
+Sys_Tutorial_Failed
+Sys_Tutorial_Step_01
+Sys_Tutorial_Step_02
+Sys_Tutorial_Step_03
+Sys_Tutorial_Step_04
+Sys_Tutorial_Step_05
+Sys_Tutorial_Success
+Title_GameStart
+TitleSounds
+Vo00_Retla_Arts001_Goumei
+Vo00_Retla_Arts011_Meikou
+Vo00_Retla_Arts012_Ensen
+Vo00_Retla_Arts021_Hyousou
+Vo00_Retla_Arts022_Raisou
+Vo00_Retla_Arts031_Enbu
+Vo00_Retla_Arts032_Hyouka
+Vo00_Retla_Arts041_Shingetsu
+Vo00_Retla_Arts042_Zero
+Vo00_Retla_Arts043_Utsuro
+Vo00_Retla_Arts050_Hyohajin
+Vo00_Retla_Arts051_Enha
+Vo00_Retla_Arts052_Raiha
+Vo00_Retla_Arts061_Kikoukaikyaku
+Vo00_Retla_Arts062_GouraiKaikyaku
+Vo00_Retla_Arts063_Mettsui
+Vo00_Retla_Arts070_Hekirekifuro
+Vo00_Retla_Arts071_Meirei
+Vo00_Retla_Arts072_Touketsu
+Vo00_Retla_Arts080_Onibimatoi
+Vo00_Retla_Arts081_Muhyou
+Vo00_Retla_Arts082_Raijin
+Vo00_Retla_Arts090_Kerihibana
+Vo00_Retla_Arts091_Senkou
+Vo00_Retla_Arts100_Fujingeki
+Vo00_Retla_Arts101_Fuujinengeki
+Vo00_Retla_Arts102_Seirangeki
+Vo00_Retla_Battle_BossVictory01
+Vo00_Retla_Battle_BossVictory02
+Vo00_Retla_Battle_BossVictory03
+Vo00_Retla_Battle_Victory03
+Vo00_Retla_Battle_Victory04
+Vo00_Retla_BattleStart03
+Vo00_Retla_BattleStart04
+Vo00_Retla_BattleStart05
+Vo00_Retla_EventRoom_Portal
+Vo00_Retla_EventRoom_Random_Neg
+Vo00_Retla_EventRoom_Random_Pos
+Vo00_Retla_EventRoom_Rest
+Vo00_Retla_EventRoom_Sakura
+Vo00_Retla_EventRoom_Shop
+Vo00_Retla_EventRoom_Shop_Special
+Vo00_Retla_EventRoom_Treasure
+Vo00_Retla_Lobby_HighDifficulty
+Vo00_Retla_Lobby_Idle_01
+Vo00_Retla_Lobby_Idle_02
+Vo00_Retla_Lobby_Idle_03
+Vo00_Retla_Lobby_Idle_04
+Vo00_Retla_Lobby_Return
+Vo00_Retla_Lobby_Select_Start
+Vo00_Retla_Lobby_Select_Trial
+Vo00_Retla_Lobby_StartChallenge
+Vo00_Retla_Mtn_Idle_01
+Vo00_Retla_Mtn_Idle_02
+Vo00_Retla_Mtn_Idle_03
+Vo00_Retla_Mtn_Idle_LowHP_01
+Vo00_Retla_Mtn_Idle_LowHP_02
+Vo00_Retla_Mtn_Idle_LowHP_03
+Vo00_Retla_OneMore
+Vo00_Retla_OVA_Lev02_Activation
+Vo00_Retla_OVA_Lev03_Activation
+Vo00_Retla_OVT_Lev02_Activation
+Vo00_Retla_OVT_Lev03_Activation
+Vo00_Retla_React_Apply_Dark
+Vo00_Retla_React_Apply_Fire
+Vo00_Retla_React_Apply_Ice
+Vo00_Retla_React_Apply_Light
+Vo00_Retla_React_Apply_Thunder
+Vo00_Retla_React_DamageField
+Vo00_Retla_React_Enter_SpFloor
+Vo00_Retla_React_Option
+Vo00_Retla_React_Pulled
+Vo00_Retla_React_Receive_Dark
+Vo00_Retla_React_Receive_Fire
+Vo00_Retla_React_Receive_Ice
+Vo00_Retla_React_Receive_Light
+Vo00_Retla_React_Receive_Thunder
+Vo00_Retla_Tension200
+Vo00_Retla_Tension300
+Vo00_Retla_Test_Volume
+Vo00_Retla_Tutorial_Finish
+Vo00_Retla_Tutorial_Retry
+Vo00_Retla_Tutorial_Start
+Vo00_Retla_Tutorial_Success
+VO_Battle
+VO_Dungeon
+VO_General
+
+### LANGUAGE NAMES
+SFX
+
+### BUS NAMES
+01_BGM = 0
+02_SE = 0
+03_VOICE = 0
+Ambient
+DungeonSE
+Enemy
+GeneralSFX
+Master Audio Bus = 0
+Retla
+Retla_SE
+Retla_Voice
+System
+
+### SFX NAMES (Init.bnk)
+Hall_Large
+System
+
+### ACOUSTIC TEXTURE NAMES (Init.bnk)
+Acoustic_Banner
+Anechoic
+Brick
+Carpet
+Concrete
+Cork_Tiles
+Curtains
+Drywall
+Fabric
+Mountain
+Tile
+Wood
+Wood_Bright
+Wood_Deep
+
+### BASE RTPC/GAME-VARIABLE NAMES (Init.bnk)
+BGMVolume
+FloorTypes
+MastarVolume
+SEVolume
+VoiceVolume
+
+### RTPC/GAME-VARIABLE NAMES (Init.bnk)
+BGMVolume
+MastarVolume
+SEVolume
+VoiceVolume
+
+### VARIABLE NAMES (Init.bnk)
+BGM_Lowpass
+BGM_Mute
+BGM_Season_State
+BGM_Type_State
+GroundTexture
+Master_Mute
+ME_State
+SE_Mute
+Voice_Mute
+# 1036723336
+# 887941769
+# 863681512
+# 535682052
+
+### VALUE NAMES (Init.bnk)
+True
+
+### EVENT NAMES (Ambient.bnk)
+Ambient_Autumn01
+Ambient_Spring01
+Ambient_Summer_River
+Ambient_Winter01
+
+### SFX NAMES (Ambient.bnk)
+Dialog_Too_Quiet
+
+### EVENT NAMES (BGM.bnk)
+BGM_Battle_Play
+BGM_Battle_State_Autumn
+BGM_Battle_State_Boss
+BGM_Battle_State_Demo
+BGM_Battle_State_Spring
+BGM_Battle_State_Summer
+BGM_Battle_State_Winter
+BGM_Battle_Stop
+BGM_BossClear_Play
+BGM_BossClear_Stop
+BGM_Dungeon_Play
+BGM_Dungeon_State_Autumn
+BGM_Dungeon_State_Spring
+BGM_Dungeon_State_Summer
+BGM_Dungeon_State_Winter
+BGM_Dungeon_Stop
+BGM_Gameover_Play
+BGM_Gameover_Stop
+BGM_Lobby_Play
+BGM_Lobby_Stop
+BGM_LowpassState_OFF
+BGM_LowpassState_On
+BGM_StageClear_Play
+BGM_StageClear_Stop
+BGM_Title_Play
+BGM_Title_Stop
+Play_BattleBGM
+Play_DungeonBGM
+Play_TitleBGM
+Stop_BattleBGM
+Stop_DungeonBGM
+Stop_TitleBGM
+
+### VARIABLE NAMES (BGM.bnk)
+BGM_Lowpass
+BGM_Season_State
+BGM_Type_State
+# 106380202
+# 943299432
+# 859713839
+# 303502361
+# 294420333
+# 313584920
+# 635815608
+# 305464700
+# 449980803
+# 783303790
+# 986246736
+# 450832874
+# 601344435
+# 149827296
+# 838423375
+# 1027604181
+# 655028332
+# 918561881
+
+### VALUE NAMES (BGM.bnk)
+Autumn
+Battle
+Boss
+Demo
+Dungeon
+OFF
+On
+Spring
+Summer
+Winter
+
+### EVENT NAMES (BGM_Battle.bnk)
+BGM_Battle_Play
+BGM_Battle_State_Autumn
+BGM_Battle_State_Boss
+BGM_Battle_State_Demo
+BGM_Battle_State_Spring
+BGM_Battle_State_Summer
+BGM_Battle_State_Winter
+BGM_Battle_Stop
+
+### VARIABLE NAMES (BGM_Battle.bnk)
+BGM_Lowpass
+BGM_Season_State
+BGM_Type_State
+# 449980803
+# 783303790
+# 986246736
+# 450832874
+# 601344435
+# 149827296
+# 838423375
+# 1027604181
+# 655028332
+# 918561881
+
+### VALUE NAMES (BGM_Battle.bnk)
+Autumn
+Battle
+Boss
+Demo
+On
+Spring
+Summer
+Winter
+
+### EVENT NAMES (BGM_Dungeon.bnk)
+BGM_Dungeon_Play
+BGM_Dungeon_State_Autumn
+BGM_Dungeon_State_Spring
+BGM_Dungeon_State_Summer
+BGM_Dungeon_State_Winter
+BGM_Dungeon_Stop
+
+### VARIABLE NAMES (BGM_Dungeon.bnk)
+BGM_Lowpass
+BGM_Season_State
+BGM_Type_State
+# 106380202
+# 943299432
+# 859713839
+# 303502361
+# 294420333
+# 313584920
+# 635815608
+# 305464700
+
+### VALUE NAMES (BGM_Dungeon.bnk)
+Autumn
+Demo
+Dungeon
+On
+Spring
+Summer
+Winter
+
+### EVENT NAMES (BGM_Other.bnk)
+BGM_BossClear_Play
+BGM_BossClear_Stop
+BGM_Gameover_Play
+BGM_Gameover_Stop
+BGM_Lobby_Play
+BGM_Lobby_Stop
+BGM_StageClear_Play
+BGM_StageClear_Stop
+BGM_Title_Play
+BGM_Title_Stop
+
+### EVENT NAMES (BattleSFX.bnk)
+Sys_Battle_Start01
+Sys_Battle_Start02
+Sys_Battle_Start03
+Sys_Battle_Start04
+Sys_Battle_Start05
+Sys_Battle_Victory01
+Sys_Battle_Victory02
+Sys_Battle_Victory03
+Sys_Battle_Victory04
+Sys_Battle_VictoryBoss01
+Sys_Battle_VictoryBoss02
+Sys_Battle_VictoryBoss03
+Sys_BResult_ExpGauge
+Sys_BResult_LevelUp
+Sys_Enemy_Defeat01
+Sys_Enemy_Defeat02
+Sys_Enemy_Defeat03
+Sys_Enemy_Hit_Dark_01
+Sys_Enemy_Hit_Dark_02
+Sys_Enemy_Hit_Fire_01
+Sys_Enemy_Hit_Fire_02
+Sys_Enemy_Hit_Ice_01
+Sys_Enemy_Hit_Ice_02
+Sys_Enemy_Hit_Impact_01
+Sys_Enemy_Hit_Impact_02
+Sys_Enemy_Hit_Light_01
+Sys_Enemy_Hit_Light_02
+Sys_Enemy_Hit_Slash_01
+Sys_Enemy_Hit_Slash_02
+Sys_Enemy_Hit_Thunder_01
+Sys_Enemy_Hit_Thunder_02
+Sys_LockOn_Acquire
+Sys_LockOn_Release
+Sys_LockOn_SwitchTarget
+Sys_OVA_Lev01_Activation
+Sys_OVA_Lev02_Activation
+Sys_OVA_Lev03_Activation
+Sys_OVT_Active_lp_Lv01
+Sys_OVT_Active_lp_Lv02
+Sys_OVT_Active_lp_Lv03
+Sys_OVT_Lev01_Activation
+Sys_OVT_Lev02_Activation
+Sys_OVT_Lev03_Activation
+Sys_Tutorial_Failed
+Sys_Tutorial_Step_01
+Sys_Tutorial_Step_02
+Sys_Tutorial_Step_03
+Sys_Tutorial_Step_04
+Sys_Tutorial_Step_05
+Sys_Tutorial_Success
+
+### EVENT NAMES (DungeonSFX.bnk)
+Dungeon_DepthDecrease
+Dungeon_DepthEffect
+Dungeon_DepthIncrease
+Dungeon_RestRoomDecide
+Dungeon_RestRoomSelect
+Dungeon_SakuraRoomDecide
+Dungeon_SakuraRoomSelect
+Dungeon_Shop_ItemBuying
+Dungeon_Shop_ItemSelect
+Dungeon_Shop_ListDecide
+Dungeon_Shop_ListSelect
+Dungeon_SquareCancel
+Dungeon_SquareDecide
+Dungeon_SquareSelect
+Dungeon_Status_ArtsMode_ArtsDecide
+Dungeon_Status_ArtsMode_ArtsFocus
+Dungeon_Status_ArtsMode_ArtsFocusOut
+Dungeon_Status_ArtsMode_ArtsRemove
+Dungeon_Status_ArtsMode_Select
+Dungeon_Status_ArtsMode_Transition
+Dungeon_Treasure_DoorOpen
+Dungeon_Treasure_ListDecide
+Dungeon_Treasure_ListSelect
+Retla_Move_Footstep
+
+### SFX NAMES (DungeonSFX.bnk)
+Have_U_Ever_Been_Outside
+
+### VARIABLE NAMES (DungeonSFX.bnk)
+GroundTexture
+ShopItemTypes
+
+### VALUE NAMES (DungeonSFX.bnk)
+Attribute
+Glasses
+GravelM
+GravelS
+River
+Scroll
+Snow
+Stone
+Wood
+
+### EVENT NAMES (Dungeon_SakuraRoom_DepthEffect_Delete.bnk)
+Dungeon_SakuraRoom_DepthEffect_Delete
+
+### EVENT NAMES (Dungeon_SquareMove.bnk)
+Dungeon_SquareMove
+
+### EVENT NAMES (E02_Ninja_Break.bnk)
+E02_Ninja_Break
+
+### EVENT NAMES (E02_Ninja_ContinusSlash_01.bnk)
+E02_Ninja_ContinusSlash_01
+
+### EVENT NAMES (E02_Ninja_ContinusSlash_02.bnk)
+E02_Ninja_ContinusSlash_02
+
+### EVENT NAMES (E03_BladeMusha_Enchanted_SlashShoot_01.bnk)
+E03_BladeMusha_Enchanted_SlashShoot_01
+
+### EVENT NAMES (E03_BladeMusha_Enchanted_SlashShoot_02.bnk)
+E03_BladeMusha_Enchanted_SlashShoot_02
+
+### EVENT NAMES (E03_BladeMusha_Enchanted_SweepSlash.bnk)
+E03_BladeMusha_Enchanted_SweepSlash
+
+### EVENT NAMES (E03_BladeMusha_Enchanted_Thrust.bnk)
+E03_BladeMusha_Enchanted_Thrust
+
+### EVENT NAMES (E03_BladeMusha_FootStep.bnk)
+E03_BladeMusha_FootStep
+
+### EVENT NAMES (E03_BladeMusha_SlashShoot_Effect_01.bnk)
+E03_BladeMusha_SlashShoot_Effect_01
+
+### EVENT NAMES (E03_BladeMusha_SlashShoot_Effect_02.bnk)
+E03_BladeMusha_SlashShoot_Effect_02
+
+### EVENT NAMES (E03_Musha_CounterStance.bnk)
+E03_Musha_CounterStance
+
+### EVENT NAMES (E03_ShieldMusha_Damage.bnk)
+E03_ShieldMusha_Damage
+
+### EVENT NAMES (E03_ShieldMusha_Dead.bnk)
+E03_ShieldMusha_Dead
+
+### EVENT NAMES (E03_ShieldMusha_DefenceCycle.bnk)
+E03_ShieldMusha_DefenceCycle
+
+### EVENT NAMES (E03_ShieldMusha_DefenceEnd.bnk)
+E03_ShieldMusha_DefenceEnd
+
+### EVENT NAMES (E03_ShieldMusha_DefenceStart.bnk)
+E03_ShieldMusha_DefenceStart
+
+### EVENT NAMES (E03_ShieldMusha_ShieldBash.bnk)
+E03_ShieldMusha_ShieldBash
+
+### EVENT NAMES (E03_ShieldMusha_ShieldOff.bnk)
+E03_ShieldMusha_ShieldOff
+
+### EVENT NAMES (E03_ShieldMusha_ShieldUp.bnk)
+E03_ShieldMusha_ShieldUp
+
+### EVENT NAMES (E03_ShieldMusha_Slash.bnk)
+E03_ShieldMusha_Slash
+
+### EVENT NAMES (E03_ShieldMusha_Squeeze.bnk)
+E03_ShieldMusha_Squeeze
+
+### EVENT NAMES (E04_Gajumaru_Breath_Effect.bnk)
+E04_Gajumaru_Breath_Effect
+
+### EVENT NAMES (E04_Gajumaru_Damage_02.bnk)
+E04_Gajumaru_Damage_02
+
+### EVENT NAMES (E04_Gajumaru_Fireball_Effect.bnk)
+E04_Gajumaru_Fireball_Effect
+
+### EVENT NAMES (E04_Gajumaru_Footstep.bnk)
+E04_Gajumaru_Footstep
+
+### EVENT NAMES (E04_Gajumaru_MegaBreath_Effect.bnk)
+E04_Gajumaru_MegaBreath_Effect
+
+### EVENT NAMES (E04_Gajumaru_RushScratch_Body.bnk)
+E04_Gajumaru_RushScratch_Body
+
+### EVENT NAMES (E04_Gajumaru_RushScratch_Effect.bnk)
+E04_Gajumaru_RushScratch_Effect
+
+### EVENT NAMES (E04_Gajumaru_Scratch1_02.bnk)
+E04_Gajumaru_Scratch1_02
+
+### EVENT NAMES (E04_Gajumaru_Scratch5_01.bnk)
+E04_Gajumaru_Scratch5_01
+
+### EVENT NAMES (E04_Gajumaru_Scratch5_02.bnk)
+E04_Gajumaru_Scratch5_02
+
+### EVENT NAMES (E04_Gajumaru_Scratch5_03.bnk)
+E04_Gajumaru_Scratch5_03
+
+### EVENT NAMES (E04_Gajumaru_Scratch5_04.bnk)
+E04_Gajumaru_Scratch5_04
+
+### EVENT NAMES (E04_Gajumaru_Scratch5_05.bnk)
+E04_Gajumaru_Scratch5_05
+
+### EVENT NAMES (E04_Gajumaru_SideStepLeft.bnk)
+E04_Gajumaru_SideStepLeft
+
+### EVENT NAMES (E04_Gajumaru_SideStepRight.bnk)
+E04_Gajumaru_SideStepRight
+
+### EVENT NAMES (E04_Gajumaru_Step_02.bnk)
+E04_Gajumaru_Step_02
+
+### EVENT NAMES (E05_Sorcerer_Break.bnk)
+E05_Sorcerer_Break
+
+### EVENT NAMES (E05_Sorcerer_Damage.bnk)
+E05_Sorcerer_Damage
+
+### EVENT NAMES (E05_Sorcerer_Dead.bnk)
+E05_Sorcerer_Dead
+
+### EVENT NAMES (E05_Sorcerer_Enchant.bnk)
+E05_Sorcerer_Enchant
+
+### EVENT NAMES (E05_Sorcerer_MagicChargeFire.bnk)
+E05_Sorcerer_MagicChargeFire
+
+### EVENT NAMES (E05_Sorcerer_MagicChargeIce.bnk)
+E05_Sorcerer_MagicChargeIce
+
+### EVENT NAMES (E05_Sorcerer_MagicChargeThunder.bnk)
+E05_Sorcerer_MagicChargeThunder
+
+### EVENT NAMES (E05_Sorcerer_MagicShootFire.bnk)
+E05_Sorcerer_MagicShootFire
+
+### EVENT NAMES (E05_Sorcerer_MagicShootIce.bnk)
+E05_Sorcerer_MagicShootIce
+
+### EVENT NAMES (E05_Sorcerer_MagicShootThunder.bnk)
+E05_Sorcerer_MagicShootThunder
+
+### EVENT NAMES (E05_Sorcerer_Magic_Fire_Wave_lp.bnk)
+E05_Sorcerer_Magic_Fire_Wave_lp
+
+### EVENT NAMES (E05_Sorcerer_Magic_Ice_Wave_lp.bnk)
+E05_Sorcerer_Magic_Ice_Wave_lp
+
+### EVENT NAMES (E05_Sorcerer_Magic_Thunder_Wave_lp.bnk)
+E05_Sorcerer_Magic_Thunder_Wave_lp
+
+### EVENT NAMES (E05_Sorcerer_Melee.bnk)
+E05_Sorcerer_Melee
+
+### EVENT NAMES (E05_Sorcerer_Squeeze.bnk)
+E05_Sorcerer_Squeeze
+
+### EVENT NAMES (E05_Sorcerer_Warp.bnk)
+E05_Sorcerer_Warp
+
+### EVENT NAMES (E06_Boar_Break.bnk)
+E06_Boar_Break
+
+### EVENT NAMES (E06_Boar_Damage.bnk)
+E06_Boar_Damage
+
+### EVENT NAMES (E06_Boar_Dead.bnk)
+E06_Boar_Dead
+
+### EVENT NAMES (E06_Boar_Melee.bnk)
+E06_Boar_Melee
+
+### EVENT NAMES (E06_Boar_Prepare.bnk)
+E06_Boar_Prepare
+
+### EVENT NAMES (E06_Boar_RushFalter.bnk)
+E06_Boar_RushFalter
+
+### EVENT NAMES (E06_Boar_RushLoop.bnk)
+E06_Boar_RushLoop
+
+### EVENT NAMES (E06_Boar_RushStart.bnk)
+E06_Boar_RushStart
+
+### EVENT NAMES (E06_Boar_RushStop.bnk)
+E06_Boar_RushStop
+
+### EVENT NAMES (E06_Boar_Squeeze.bnk)
+E06_Boar_Squeeze
+
+### EVENT NAMES (E06_Boar_TurningRush.bnk)
+E06_Boar_TurningRush
+
+### EVENT NAMES (E07_Rat_Bite.bnk)
+E07_Rat_Bite
+
+### EVENT NAMES (E07_Rat_Break.bnk)
+E07_Rat_Break
+
+### EVENT NAMES (E07_Rat_Damage.bnk)
+E07_Rat_Damage
+
+### EVENT NAMES (E07_Rat_Dead.bnk)
+E07_Rat_Dead
+
+### EVENT NAMES (E07_Rat_LookAround.bnk)
+E07_Rat_LookAround
+
+### EVENT NAMES (E07_Rat_SelfBomb.bnk)
+E07_Rat_SelfBomb
+
+### EVENT NAMES (E07_Rat_Squeeze.bnk)
+E07_Rat_Squeeze
+
+### EVENT NAMES (E08_Goblin_Break.bnk)
+E08_Goblin_Break
+
+### EVENT NAMES (E08_Goblin_CallReinforcement.bnk)
+E08_Goblin_CallReinforcement
+
+### EVENT NAMES (E08_Goblin_Damage.bnk)
+E08_Goblin_Damage
+
+### EVENT NAMES (E08_Goblin_Dead.bnk)
+E08_Goblin_Dead
+
+### EVENT NAMES (E08_Goblin_Melee.bnk)
+E08_Goblin_Melee
+
+### EVENT NAMES (E08_Goblin_Order.bnk)
+E08_Goblin_Order
+
+### EVENT NAMES (E08_Goblin_RecieveOrder.bnk)
+E08_Goblin_RecieveOrder
+
+### EVENT NAMES (E08_Goblin_Squeeze.bnk)
+E08_Goblin_Squeeze
+
+### EVENT NAMES (E08_Goblin_SwingCharge.bnk)
+E08_Goblin_SwingCharge
+
+### EVENT NAMES (E08_Goblin_Taunt.bnk)
+E08_Goblin_Taunt
+
+### EVENT NAMES (E08_Goblin_ThrowBomb.bnk)
+E08_Goblin_ThrowBomb
+
+### EVENT NAMES (E09_Archer_AttackAlert.bnk)
+E09_Archer_AttackAlert
+
+### EVENT NAMES (E09_Archer_BackStep.bnk)
+E09_Archer_BackStep
+
+### EVENT NAMES (E09_Archer_BackStepShoot.bnk)
+E09_Archer_BackStepShoot
+
+### EVENT NAMES (E09_Archer_BowMelee.bnk)
+E09_Archer_BowMelee
+
+### EVENT NAMES (E09_Archer_BowMelee2.bnk)
+E09_Archer_BowMelee2
+
+### EVENT NAMES (E09_Archer_BowShoot_Prepare.bnk)
+E09_Archer_BowShoot_Prepare
+
+### EVENT NAMES (E09_Archer_BowShoot_Shoot.bnk)
+E09_Archer_BowShoot_Shoot
+
+### EVENT NAMES (E09_Archer_Break.bnk)
+E09_Archer_Break
+
+### EVENT NAMES (E09_Archer_Damage.bnk)
+E09_Archer_Damage
+
+### EVENT NAMES (E09_Archer_Dead.bnk)
+E09_Archer_Dead
+
+### EVENT NAMES (E09_Archer_HeavyShoot.bnk)
+E09_Archer_HeavyShoot
+
+### EVENT NAMES (E09_Archer_HeavyShoot_Charge.bnk)
+E09_Archer_HeavyShoot_Charge
+
+### EVENT NAMES (E09_Archer_HeavyShoot_Shoot.bnk)
+E09_Archer_HeavyShoot_Shoot
+
+### EVENT NAMES (E09_Archer_RapidShoot.bnk)
+E09_Archer_RapidShoot
+
+### EVENT NAMES (E09_Archer_Shoot.bnk)
+E09_Archer_Shoot
+
+### EVENT NAMES (E09_Archer_SideStep.bnk)
+E09_Archer_SideStep
+
+### EVENT NAMES (E09_Archer_SideStepShoot.bnk)
+E09_Archer_SideStepShoot
+
+### EVENT NAMES (E09_Archer_Squeeze.bnk)
+E09_Archer_Squeeze
+
+### EVENT NAMES (E10_Oni_Break.bnk)
+E10_Oni_Break
+
+### EVENT NAMES (E10_Oni_Damage.bnk)
+E10_Oni_Damage
+
+### EVENT NAMES (E10_Oni_Dead.bnk)
+E10_Oni_Dead
+
+### EVENT NAMES (E10_Oni_IaiSlash.bnk)
+E10_Oni_IaiSlash
+
+### EVENT NAMES (E10_Oni_JumpAttack.bnk)
+E10_Oni_JumpAttack
+
+### EVENT NAMES (E10_Oni_Reinforce.bnk)
+E10_Oni_Reinforce
+
+### EVENT NAMES (E10_Oni_ShowUp.bnk)
+E10_Oni_ShowUp
+
+### EVENT NAMES (E10_Oni_SlashCombo.bnk)
+E10_Oni_SlashCombo
+
+### EVENT NAMES (E10_Oni_Squeeze.bnk)
+E10_Oni_Squeeze
+
+### EVENT NAMES (E10_Oni_Warp.bnk)
+E10_Oni_Warp
+
+### EVENT NAMES (E11_Dokuro_ArmSwing.bnk)
+E11_Dokuro_ArmSwing
+
+### EVENT NAMES (E11_Dokuro_Boomerang.bnk)
+E11_Dokuro_Boomerang
+
+### EVENT NAMES (E11_Dokuro_Break.bnk)
+E11_Dokuro_Break
+
+### EVENT NAMES (E11_Dokuro_ContinuousSlam.bnk)
+E11_Dokuro_ContinuousSlam
+
+### EVENT NAMES (E11_Dokuro_Damage.bnk)
+E11_Dokuro_Damage
+
+### EVENT NAMES (E11_Dokuro_DarkExplosion.bnk)
+E11_Dokuro_DarkExplosion
+
+### EVENT NAMES (E11_Dokuro_DarkField.bnk)
+E11_Dokuro_DarkField
+
+### EVENT NAMES (E11_Dokuro_DarkFog.bnk)
+E11_Dokuro_DarkFog
+
+### EVENT NAMES (E11_Dokuro_Dead.bnk)
+E11_Dokuro_Dead
+
+### EVENT NAMES (E11_Dokuro_GroundSlam.bnk)
+E11_Dokuro_GroundSlam
+
+### EVENT NAMES (E11_Dokuro_ShowUp.bnk)
+E11_Dokuro_ShowUp
+
+### EVENT NAMES (E11_Dokuro_SnakeStep.bnk)
+E11_Dokuro_SnakeStep
+
+### EVENT NAMES (E11_Dokuro_SoulShoot.bnk)
+E11_Dokuro_SoulShoot
+
+### EVENT NAMES (E11_Dokuro_Squeeze.bnk)
+E11_Dokuro_Squeeze
+
+### EVENT NAMES (E12_Karakuri_Break.bnk)
+E12_Karakuri_Break
+
+### EVENT NAMES (E12_Karakuri_CounterReady.bnk)
+E12_Karakuri_CounterReady
+
+### EVENT NAMES (E12_Karakuri_CounterSlash.bnk)
+E12_Karakuri_CounterSlash
+
+### EVENT NAMES (E12_Karakuri_Damage.bnk)
+E12_Karakuri_Damage
+
+### EVENT NAMES (E12_Karakuri_Dead.bnk)
+E12_Karakuri_Dead
+
+### EVENT NAMES (E12_Karakuri_DoubleSlash.bnk)
+E12_Karakuri_DoubleSlash
+
+### EVENT NAMES (E12_Karakuri_EtherMissile.bnk)
+E12_Karakuri_EtherMissile
+
+### EVENT NAMES (E12_Karakuri_LaserRapid.bnk)
+E12_Karakuri_LaserRapid
+
+### EVENT NAMES (E12_Karakuri_LaserShot.bnk)
+E12_Karakuri_LaserShot
+
+### EVENT NAMES (E12_Karakuri_LaserSweep.bnk)
+E12_Karakuri_LaserSweep
+
+### EVENT NAMES (E12_Karakuri_MoveSpinSlash.bnk)
+E12_Karakuri_MoveSpinSlash
+
+### EVENT NAMES (E12_Karakuri_MultiSlash.bnk)
+E12_Karakuri_MultiSlash
+
+### EVENT NAMES (E12_Karakuri_RushAttack.bnk)
+E12_Karakuri_RushAttack
+
+### EVENT NAMES (E12_Karakuri_SelfHeal.bnk)
+E12_Karakuri_SelfHeal
+
+### EVENT NAMES (E12_Karakuri_ShowUp.bnk)
+E12_Karakuri_ShowUp
+
+### EVENT NAMES (E12_Karakuri_SideSlash.bnk)
+E12_Karakuri_SideSlash
+
+### EVENT NAMES (E12_Karakuri_SpinSlash.bnk)
+E12_Karakuri_SpinSlash
+
+### EVENT NAMES (E12_Karakuri_Squeeze.bnk)
+E12_Karakuri_Squeeze
+
+### EVENT NAMES (E12_Karakuri_Step.bnk)
+E12_Karakuri_Step
+
+### EVENT NAMES (E13_Yukionna_BackJumpSlash.bnk)
+E13_Yukionna_BackJumpSlash
+
+### EVENT NAMES (E13_Yukionna_Break.bnk)
+E13_Yukionna_Break
+
+### EVENT NAMES (E13_Yukionna_Damage.bnk)
+E13_Yukionna_Damage
+
+### EVENT NAMES (E13_Yukionna_Dead.bnk)
+E13_Yukionna_Dead
+
+### EVENT NAMES (E13_Yukionna_IceObject.bnk)
+E13_Yukionna_IceObject
+
+### EVENT NAMES (E13_Yukionna_IcicleAttack.bnk)
+E13_Yukionna_IcicleAttack
+
+### EVENT NAMES (E13_Yukionna_MagicShoot.bnk)
+E13_Yukionna_MagicShoot
+
+### EVENT NAMES (E13_Yukionna_RotarySlash.bnk)
+E13_Yukionna_RotarySlash
+
+### EVENT NAMES (E13_Yukionna_ShowUp.bnk)
+E13_Yukionna_ShowUp
+
+### EVENT NAMES (E13_Yukionna_SideStep.bnk)
+E13_Yukionna_SideStep
+
+### EVENT NAMES (E13_Yukionna_SlashUp.bnk)
+E13_Yukionna_SlashUp
+
+### EVENT NAMES (E13_Yukionna_SpecialAttack1.bnk)
+E13_Yukionna_SpecialAttack1
+
+### EVENT NAMES (E13_Yukionna_SpecialAttack2.bnk)
+E13_Yukionna_SpecialAttack2
+
+### EVENT NAMES (E13_Yukionna_SpecialSet.bnk)
+E13_Yukionna_SpecialSet
+
+### EVENT NAMES (E13_Yukionna_Special_Start.bnk)
+E13_Yukionna_Special_Start
+
+### EVENT NAMES (E13_Yukionna_Squeeze.bnk)
+E13_Yukionna_Squeeze
+
+### EVENT NAMES (E13_Yukionna_Warp.bnk)
+E13_Yukionna_Warp
+
+### EVENT NAMES (E_BigSlime_Atk01_hit.bnk)
+E_BigSlime_Atk01_hit
+
+### EVENT NAMES (E_BigSlime_Dead.bnk)
+E_BigSlime_Dead
+
+### EVENT NAMES (E_BigSlime_Move.bnk)
+E_BigSlime_Move
+
+### EVENT NAMES (E_BigSlime_Shrink.bnk)
+E_BigSlime_Shrink
+
+### EVENT NAMES (E_BigSlime_Squeeze.bnk)
+E_BigSlime_Squeeze
+
+### EVENT NAMES (E_BigSlime_WaitAndSee.bnk)
+E_BigSlime_WaitAndSee
+
+### EVENT NAMES (E_Slime_Atk01.bnk)
+E_Slime_Atk01
+
+### EVENT NAMES (E_Slime_Atk01_hit.bnk)
+E_Slime_Atk01_hit
+
+### EVENT NAMES (E_Slime_Atk02.bnk)
+E_Slime_Atk02
+
+### EVENT NAMES (E_Slime_Atk02_hit.bnk)
+E_Slime_Atk02_hit
+
+### EVENT NAMES (E_Slime_Yellow_Move.bnk)
+E_Slime_Yellow_Move
+
+### EVENT NAMES (Enemy_Archer.bnk)
+E09_Archer_AttackAlert
+E09_Archer_BackStep
+E09_Archer_BackStepShoot
+E09_Archer_BowMelee
+E09_Archer_BowMelee2
+E09_Archer_BowShoot_Prepare
+E09_Archer_BowShoot_Shoot
+E09_Archer_Break
+E09_Archer_Damage
+E09_Archer_Dead
+E09_Archer_HeavyShoot
+E09_Archer_HeavyShoot_Charge
+E09_Archer_HeavyShoot_Shoot
+E09_Archer_RapidShoot
+E09_Archer_Shoot
+E09_Archer_SideStep
+E09_Archer_SideStepShoot
+E09_Archer_Squeeze
+
+### EVENT NAMES (Enemy_BigSlimeSEs.bnk)
+E_BigSlime_Atk01
+E_BigSlime_Atk01_hit
+E_BigSlime_Atk02
+E_BigSlime_Atk02_hit
+E_BigSlime_Atk03
+E_BigSlime_Dead
+E_BigSlime_Squeeze
+E_BigSlime_Summon
+E_Slime_ShotAtk01_OnHit
+
+### EVENT NAMES (Enemy_Boar.bnk)
+E06_Boar_Break
+E06_Boar_Damage
+E06_Boar_Dead
+E06_Boar_Melee
+E06_Boar_Prepare
+E06_Boar_RushEnd
+E06_Boar_RushFalter
+E06_Boar_RushLoop
+E06_Boar_RushStart
+E06_Boar_RushStop
+E06_Boar_Squeeze
+E06_Boar_TurningRush
+
+### EVENT NAMES (Enemy_Dokuro.bnk)
+E11_Dokuro_ArmSwing
+E11_Dokuro_Boomerang
+E11_Dokuro_Break
+E11_Dokuro_ContinuousSlam
+E11_Dokuro_Damage
+E11_Dokuro_DarkExplosion
+E11_Dokuro_DarkField
+E11_Dokuro_DarkFog
+E11_Dokuro_Dead
+E11_Dokuro_GroundSlam
+E11_Dokuro_ShowUp
+E11_Dokuro_SnakeStep
+E11_Dokuro_SoulShoot
+E11_Dokuro_Squeeze
+
+### EVENT NAMES (Enemy_Gajumaru.bnk)
+E04_Gajumaru_Break
+E04_Gajumaru_Breath
+E04_Gajumaru_Breath_Effect
+E04_Gajumaru_Damage_01
+E04_Gajumaru_Damage_02
+E04_Gajumaru_Dead
+E04_Gajumaru_DropAttack
+E04_Gajumaru_Fireball
+E04_Gajumaru_Fireball_Effect
+E04_Gajumaru_Footstep
+E04_Gajumaru_MegaBreath
+E04_Gajumaru_MegaBreath_Effect
+E04_Gajumaru_Roar_P1
+E04_Gajumaru_Roar_P2
+E04_Gajumaru_Rush
+E04_Gajumaru_RushScratch_Body
+E04_Gajumaru_RushScratch_Effect
+E04_Gajumaru_Scratch5_01
+E04_Gajumaru_Scratch5_02
+E04_Gajumaru_Scratch5_03
+E04_Gajumaru_Scratch5_04
+E04_Gajumaru_Scratch5_05
+E04_Gajumaru_Scratch_01
+E04_Gajumaru_Scratch_02
+E04_Gajumaru_Scratch_03
+E04_Gajumaru_ShowUp
+E04_Gajumaru_SideStepLeft
+E04_Gajumaru_SideStepRight
+E04_Gajumaru_Squeeze
+E04_Gajumaru_Step
+E04_Gajumaru_Step_02
+
+### EVENT NAMES (Enemy_Goblin.bnk)
+E08_Goblin_Break
+E08_Goblin_CallReinforcement
+E08_Goblin_Damage
+E08_Goblin_Dead
+E08_Goblin_Melee
+E08_Goblin_Order
+E08_Goblin_RecieveOrder
+E08_Goblin_Squeeze
+E08_Goblin_SwingCharge
+E08_Goblin_Taunt
+E08_Goblin_ThrowBomb
+
+### EVENT NAMES (Enemy_Karakuri.bnk)
+E12_Karakuri_Break
+E12_Karakuri_CounterReady
+E12_Karakuri_CounterSlash
+E12_Karakuri_Damage
+E12_Karakuri_Dead
+E12_Karakuri_DoubleSlash
+E12_Karakuri_EtherMissile
+E12_Karakuri_LaserRapid
+E12_Karakuri_LaserShot
+E12_Karakuri_LaserSweep
+E12_Karakuri_MoveSpinSlash
+E12_Karakuri_MultiSlash
+E12_Karakuri_RushAttack
+E12_Karakuri_SelfHeal
+E12_Karakuri_ShowUp
+E12_Karakuri_SideSlash
+E12_Karakuri_SpinSlash
+E12_Karakuri_Squeeze
+E12_Karakuri_Step
+
+### EVENT NAMES (Enemy_Musha.bnk)
+E03_BladeMusha_Break
+E03_BladeMusha_Damage
+E03_BladeMusha_DarkEnchant
+E03_BladeMusha_Dead
+E03_BladeMusha_Enchanted_SlashShoot_01
+E03_BladeMusha_Enchanted_SlashShoot_02
+E03_BladeMusha_Enchanted_SweepSlash
+E03_BladeMusha_Enchanted_Thrust
+E03_BladeMusha_FootStep
+E03_BladeMusha_SlashShoot
+E03_BladeMusha_SlashShoot_Effect_01
+E03_BladeMusha_SlashShoot_Effect_02
+E03_BladeMusha_Squeeze
+E03_BladeMusha_SweepSlash
+E03_BladeMusha_Thrust
+E03_Musha_BackStep
+E03_Musha_CounterSlash
+E03_Musha_CounterStance
+E03_Musha_Damage
+E03_Musha_Dead
+E03_Musha_JumpAttack
+E03_Musha_Slash
+E03_Musha_Squeeze
+E03_ShieldMusha_Damage
+E03_ShieldMusha_Dead
+E03_ShieldMusha_DefenceCycle
+E03_ShieldMusha_DefenceEnd
+E03_ShieldMusha_DefenceStart
+E03_ShieldMusha_ShieldBash
+E03_ShieldMusha_ShieldOff
+E03_ShieldMusha_ShieldUp
+E03_ShieldMusha_Slash
+E03_ShieldMusha_Squeeze
+
+### EVENT NAMES (Enemy_Ninja.bnk)
+E02_Ninja_BackRoll
+E02_Ninja_Break
+E02_Ninja_ContinusShuriken
+E02_Ninja_ContinusSlash_01
+E02_Ninja_ContinusSlash_02
+E02_Ninja_ContinusSlash_03
+E02_Ninja_Damaged
+E02_Ninja_Dash
+E02_Ninja_Dead
+E02_Ninja_Shuriken
+E02_Ninja_Slash
+E02_Ninja_Squeeze
+E02_Ninja_WarpMove
+E02_Ninja_WarpShuriken
+
+### EVENT NAMES (Enemy_Oni.bnk)
+E10_Oni_Break
+E10_Oni_Damage
+E10_Oni_Dead
+E10_Oni_IaiSlash
+E10_Oni_JumpAttack
+E10_Oni_Movefoward
+E10_Oni_Reinforce
+E10_Oni_ShowUp
+E10_Oni_SlashCombo
+E10_Oni_Squeeze
+E10_Oni_Warp
+
+### EVENT NAMES (Enemy_Rat.bnk)
+E07_Rat_Bite
+E07_Rat_Break
+E07_Rat_Damage
+E07_Rat_Dead
+E07_Rat_LookAround
+E07_Rat_SelfBomb_01
+E07_Rat_SelfBomb_02
+E07_Rat_SelfBomb_03
+E07_Rat_Squeeze
+E07_Rat_ThrowCoin
+
+### EVENT NAMES (Enemy_SlimeSEs.bnk)
+E_BigSlime_Atk01
+E_BigSlime_Atk01_hit
+E_BigSlime_Atk02
+E_BigSlime_Atk02_hit
+E_BigSlime_Atk03
+E_BigSlime_Dead
+E_BigSlime_Move
+E_BigSlime_Squeeze
+E_BigSlime_Summon
+E_BigSlime_WaitAndSee
+E_Slime_Atk01
+E_Slime_Atk01_hit
+E_Slime_Atk02
+E_Slime_Atk02_hit
+E_Slime_Damaged
+E_Slime_Dead
+E_Slime_Discover
+E_Slime_Ground
+E_Slime_Lock_OnHit
+E_Slime_Lock_Out
+E_Slime_LockAtk
+E_Slime_LockContinue
+E_Slime_Move
+E_Slime_PhyAtk01
+E_Slime_PhyAtk02
+E_Slime_ShotAtk01
+E_Slime_ShotAtk01_OnHit
+E_Slime_Squeeze
+E_Slime_Summoned
+E_Slime_WaitAndSee
+E_Slime_Yellow_Move
+
+### EVENT NAMES (Enemy_Sorcerer.bnk)
+E05_Sorcerer_Break
+E05_Sorcerer_Damage
+E05_Sorcerer_Dead
+E05_Sorcerer_Enchant
+E05_Sorcerer_Magic_Fire_Wave_lp
+E05_Sorcerer_Magic_Ice_Wave_lp
+E05_Sorcerer_Magic_Thunder_Wave_lp
+E05_Sorcerer_MagicChargeFire
+E05_Sorcerer_MagicChargeIce
+E05_Sorcerer_MagicChargeThunder
+E05_Sorcerer_MagicShootFire
+E05_Sorcerer_MagicShootIce
+E05_Sorcerer_MagicShootThunder
+E05_Sorcerer_Melee
+E05_Sorcerer_Squeeze
+E05_Sorcerer_Warp
+
+### EVENT NAMES (Enemy_Yukionna.bnk)
+E13_Yukionna_BackJumpSlash
+E13_Yukionna_Break
+E13_Yukionna_Damage
+E13_Yukionna_Dead
+E13_Yukionna_IceObject
+E13_Yukionna_IcicleAttack
+E13_Yukionna_MagicShoot
+E13_Yukionna_RotarySlash
+E13_Yukionna_ShowUp
+E13_Yukionna_SideStep
+E13_Yukionna_SlashUp
+E13_Yukionna_Special_Casting
+E13_Yukionna_Special_Start
+E13_Yukionna_SpecialAttack1
+E13_Yukionna_SpecialAttack2
+E13_Yukionna_Squeeze
+E13_Yukionna_Warp
+
+### EVENT NAMES (GeneralSFX.bnk)
+General_AttributeDecide
+General_AttributeSelect
+General_Beep
+General_Cancel
+General_Decide
+General_Select
+
+### VARIABLE NAMES (GeneralSFX.bnk)
+ShopItemTypes
+
+### VALUE NAMES (GeneralSFX.bnk)
+Attribute
+Scroll
+
+### EVENT NAMES (General_Checkbox_Off.bnk)
+General_Checkbox_Off
+
+### EVENT NAMES (General_Checkbox_On.bnk)
+General_Checkbox_On
+
+### EVENT NAMES (General_Page_Next.bnk)
+General_Page_Next
+
+### EVENT NAMES (General_Tutorial_Window_Open.bnk)
+General_Tutorial_Window_Open
+
+### EVENT NAMES (General_Window_Close.bnk)
+General_Window_Close
+
+### EVENT NAMES (General_Window_Open.bnk)
+General_Window_Open
+
+### EVENT NAMES (LobbySFX.bnk)
+Lobby_ArtsDecide
+Lobby_ArtsSelect
+Lobby_ModeDecide
+Lobby_ModeSelect
+
+### EVENT NAMES (Lobby_ModeSelect_02.bnk)
+Lobby_ModeSelect_02
+
+### EVENT NAMES (New_Event.bnk)
+New_Event
+
+### EVENT NAMES (New_Event_12.bnk)
+New_Event_12
+
+### EVENT NAMES (New_Event_13.bnk)
+New_Event_13
+
+### EVENT NAMES (New_Event_14.bnk)
+New_Event_14
+
+### EVENT NAMES (New_Event_15.bnk)
+New_Event_15
+
+### EVENT NAMES (Play_BGM.bnk)
+Play_BGM
+
+### VARIABLE NAMES (Play_BGM.bnk)
+BGM_Lowpass
+BGM_Season_State
+BGM_Type_State
+# 449980803
+# 783303790
+# 986246736
+# 450832874
+# 601344435
+# 149827296
+# 838423375
+# 1027604181
+# 655028332
+# 918561881
+
+### VALUE NAMES (Play_BGM.bnk)
+Autumn
+Battle
+Boss
+Demo
+On
+Spring
+Summer
+Winter
+
+### EVENT NAMES (Play_Retla_Arts050_Hyouha_Cast.bnk)
+Play_Retla_Arts050_Hyouha_Cast
+
+### EVENT NAMES (Play_Retla_Arts050_Hyouha_Wave_lp.bnk)
+Play_Retla_Arts050_Hyouha_Wave_lp
+
+### EVENT NAMES (Play_Retla_Arts051_Enha_Cast.bnk)
+Play_Retla_Arts051_Enha_Cast
+
+### EVENT NAMES (Play_Retla_Arts051_Enha_Wave_lp.bnk)
+Play_Retla_Arts051_Enha_Wave_lp
+
+### EVENT NAMES (Play_Retla_Arts052_Raiha_Cast.bnk)
+Play_Retla_Arts052_Raiha_Cast
+
+### EVENT NAMES (Play_Retla_Arts052_Raiha_Wave_lp.bnk)
+Play_Retla_Arts052_Raiha_Wave_lp
+
+### EVENT NAMES (Play_Retla_Arts070_Hekireki_Circle_lp.bnk)
+Play_Retla_Arts070_Hekireki_Circle_lp
+
+### EVENT NAMES (Play_Retla_Arts070_Hekireki_Sphere.bnk)
+Play_Retla_Arts070_Hekireki_Sphere
+
+### EVENT NAMES (Play_Retla_Arts070_Hekireki_Step.bnk)
+Play_Retla_Arts070_Hekireki_Step
+
+### EVENT NAMES (Play_Retla_Arts071_Meirei_Circle_lp.bnk)
+Play_Retla_Arts071_Meirei_Circle_lp
+
+### EVENT NAMES (Play_Retla_Arts071_Meirei_Sphere.bnk)
+Play_Retla_Arts071_Meirei_Sphere
+
+### EVENT NAMES (Play_Retla_Arts071_Meirei_Step.bnk)
+Play_Retla_Arts071_Meirei_Step
+
+### EVENT NAMES (Play_Retla_Arts072_Touketsu_Circle_lp.bnk)
+Play_Retla_Arts072_Touketsu_Circle_lp
+
+### EVENT NAMES (Play_Retla_Arts072_Touketsu_Sphere.bnk)
+Play_Retla_Arts072_Touketsu_Sphere
+
+### EVENT NAMES (Play_Retla_Arts072_Touketsu_Step.bnk)
+Play_Retla_Arts072_Touketsu_Step
+
+### EVENT NAMES (Play_Retla_Arts080_Onibi_Fireball_lp.bnk)
+Play_Retla_Arts080_Onibi_Fireball_lp
+
+### EVENT NAMES (Play_Retla_Arts080_Onibi_Jump.bnk)
+Play_Retla_Arts080_Onibi_Jump
+
+### EVENT NAMES (Play_Retla_Arts081_Muhyou_Iceball_lp.bnk)
+Play_Retla_Arts081_Muhyou_Iceball_lp
+
+### EVENT NAMES (Play_Retla_Arts081_Muhyou_Jump.bnk)
+Play_Retla_Arts081_Muhyou_Jump
+
+### EVENT NAMES (Play_Retla_Arts082_Raijin_Jump.bnk)
+Play_Retla_Arts082_Raijin_Jump
+
+### EVENT NAMES (Play_Retla_Arts082_Raijin_Thunderball_lp.bnk)
+Play_Retla_Arts082_Raijin_Thunderball_lp
+
+### EVENT NAMES (Play_Retla_Arts090_Kerihibana_Explosion.bnk)
+Play_Retla_Arts090_Kerihibana_Explosion
+
+### EVENT NAMES (Play_Retla_Arts090_Kerihibana_Kick.bnk)
+Play_Retla_Arts090_Kerihibana_Kick
+
+### EVENT NAMES (Play_Retla_Arts091_Senkou_Explosion.bnk)
+Play_Retla_Arts091_Senkou_Explosion
+
+### EVENT NAMES (Play_Retla_Arts091_Senkou_Kick.bnk)
+Play_Retla_Arts091_Senkou_Kick
+
+### EVENT NAMES (Play_Retla_Arts100_Fuujin_Jump.bnk)
+Play_Retla_Arts100_Fuujin_Jump
+
+### EVENT NAMES (Play_Retla_Arts100_Fuujin_Storm.bnk)
+Play_Retla_Arts100_Fuujin_Storm
+
+### EVENT NAMES (Play_Retla_Arts101_Fuujinengeki_Jump.bnk)
+Play_Retla_Arts101_Fuujinengeki_Jump
+
+### EVENT NAMES (Play_Retla_Arts101_Fuujinengeki_Storm.bnk)
+Play_Retla_Arts101_Fuujinengeki_Storm
+
+### EVENT NAMES (Play_Retla_Arts102_Seirangeki_Jump.bnk)
+Play_Retla_Arts102_Seirangeki_Jump
+
+### EVENT NAMES (Play_Retla_Arts102_Seirangeki_Storm.bnk)
+Play_Retla_Arts102_Seirangeki_Storm
+
+### EVENT NAMES (ResetVolumes.bnk)
+ResetVolumes
+
+### EVENT NAMES (RetlaSEs.bnk)
+Retla_Arts000_Gourai
+Retla_Arts001_Goumei
+Retla_Arts001_Goumei_Ground
+Retla_Arts010_Shichisen
+Retla_Arts011_Meikou
+Retla_Arts011_Meikou_02
+Retla_Arts012_Ensen
+Retla_Arts012_Ensen_02
+Retla_Arts020_Koretsu
+Retla_Arts021_Hyousou
+Retla_Arts021_Hyousou_Ground
+Retla_Arts022_Raisou
+Retla_Arts022_Raisou_Ground
+Retla_Arts030_Yorukagura
+Retla_Arts031_Enbu
+Retla_Arts032_Hyouka
+Retla_Arts040_Gekko
+Retla_Arts041_Shingetsu
+Retla_Arts042_Zero
+Retla_Arts043_Utsuro
+Retla_Arts060_Kaikikyaku
+Retla_Arts061_Kikoukaikyaku
+Retla_Arts062_Gouraikaikyaku
+Retla_Arts063_Mettsui
+Retla_Atk01_NrmlAtk01
+Retla_Atk01_NrmlAtk02
+Retla_Atk01_NrmlAtk03
+Retla_Atk01_NrmlAtk04
+Retla_Atk01_NrmlAtk05
+Retla_Atk02_PowAtk01
+Retla_Atk02_PowAtk02
+Retla_Atk02_PowAtk03
+Retla_Blocked
+Retla_Blocked_Just
+Retla_Move_Footstep
+Retla_Mtn01_Walk
+Retla_Mtn02_FrontStep
+Retla_Mtn03_SideStep
+Retla_Mtn04_BackStep
+Retla_Mtn04_Damaged01
+Retla_Mtn04_Damaged02
+Retla_Mtn04_Damaged03
+Retla_Mtn05_Down01
+Retla_Mtn05_Down02
+Retla_Mtn05_Down03
+Retla_Mtn06_Shiled01_Blocked
+Retla_Mtn06_Shiled02_Blocked_Just
+Retla_Mtn06_Shiled03_Shield_Burst
+Retla_Mtn06_Shiled04_Shield_Off
+Retla_Mtn06_Shiled04_Shield_Open
+Retla_Mtn06_Shiled05_Shield_Break
+Retla_Shield_Burst
+Retla_Slash_hit
+
+### SFX NAMES (RetlaSEs.bnk)
+Have_U_Ever_Been_Outside
+
+### VARIABLE NAMES (RetlaSEs.bnk)
+BurstDamageRate
+GroundTexture
+SequentialSoundSteps
+
+### VALUE NAMES (RetlaSEs.bnk)
+Glasses
+GravelM
+GravelS
+Level1
+Level2
+Level3
+River
+Snow
+Step01
+Step02
+Step03
+Step04
+Step05
+Step06
+Step07
+Step08
+Stone
+Wood
+
+### EVENT NAMES (Retla_Arts001_Goumei.bnk)
+Retla_Arts001_Goumei
+
+### EVENT NAMES (Retla_Arts001_Goumei_Ground.bnk)
+Retla_Arts001_Goumei_Ground
+
+### EVENT NAMES (Retla_Arts011_Meikou.bnk)
+Retla_Arts011_Meikou
+
+### EVENT NAMES (Retla_Arts011_Meikou_02.bnk)
+Retla_Arts011_Meikou_02
+
+### EVENT NAMES (Retla_Arts012_Ensen.bnk)
+Retla_Arts012_Ensen
+
+### EVENT NAMES (Retla_Arts012_Ensen_02.bnk)
+Retla_Arts012_Ensen_02
+
+### EVENT NAMES (Retla_Arts021_Hyousou.bnk)
+Retla_Arts021_Hyousou
+
+### EVENT NAMES (Retla_Arts021_Hyousou_Ground.bnk)
+Retla_Arts021_Hyousou_Ground
+
+### EVENT NAMES (Retla_Arts022_Raisou.bnk)
+Retla_Arts022_Raisou
+
+### EVENT NAMES (Retla_Arts022_Raisou_Ground.bnk)
+Retla_Arts022_Raisou_Ground
+
+### EVENT NAMES (Retla_Arts031_Enbu.bnk)
+Retla_Arts031_Enbu
+
+### EVENT NAMES (Retla_Arts032_Hyouka.bnk)
+Retla_Arts032_Hyouka
+
+### EVENT NAMES (Retla_Arts041_Shingetsu.bnk)
+Retla_Arts041_Shingetsu
+
+### EVENT NAMES (Retla_Arts042_Zero.bnk)
+Retla_Arts042_Zero
+
+### EVENT NAMES (Retla_Arts043_Utsuro.bnk)
+Retla_Arts043_Utsuro
+
+### EVENT NAMES (Retla_Arts050_Hyouha.bnk)
+Retla_Arts050_Hyouha
+
+### EVENT NAMES (Retla_Arts050_Hyouha_Cast.bnk)
+Retla_Arts050_Hyouha_Cast
+
+### EVENT NAMES (Retla_Arts050_Hyouha_Wave_lp.bnk)
+Retla_Arts050_Hyouha_Wave_lp
+
+### EVENT NAMES (Retla_Arts051_Enha.bnk)
+Retla_Arts051_Enha
+
+### EVENT NAMES (Retla_Arts051_Enha_Cast.bnk)
+Retla_Arts051_Enha_Cast
+
+### EVENT NAMES (Retla_Arts051_Enha_Wave_lp.bnk)
+Retla_Arts051_Enha_Wave_lp
+
+### EVENT NAMES (Retla_Arts052_Raiha.bnk)
+Retla_Arts052_Raiha
+
+### EVENT NAMES (Retla_Arts052_Raiha_Cast.bnk)
+Retla_Arts052_Raiha_Cast
+
+### EVENT NAMES (Retla_Arts052_Raiha_Wave_lp.bnk)
+Retla_Arts052_Raiha_Wave_lp
+
+### EVENT NAMES (Retla_Arts061_Kikoukaikyaku.bnk)
+Retla_Arts061_Kikoukaikyaku
+
+### EVENT NAMES (Retla_Arts062_Gouraikaikyaku.bnk)
+Retla_Arts062_Gouraikaikyaku
+
+### EVENT NAMES (Retla_Arts063_Mettsui.bnk)
+Retla_Arts063_Mettsui
+
+### EVENT NAMES (Retla_Arts070_Hekireki.bnk)
+Retla_Arts070_Hekireki
+
+### EVENT NAMES (Retla_Arts070_Hekireki_Circle_lp.bnk)
+Retla_Arts070_Hekireki_Circle_lp
+
+### EVENT NAMES (Retla_Arts070_Hekireki_Sphere.bnk)
+Retla_Arts070_Hekireki_Sphere
+
+### EVENT NAMES (Retla_Arts070_Hekireki_Step.bnk)
+Retla_Arts070_Hekireki_Step
+
+### EVENT NAMES (Retla_Arts071_Meirei.bnk)
+Retla_Arts071_Meirei
+
+### EVENT NAMES (Retla_Arts071_Meirei_Circle_lp.bnk)
+Retla_Arts071_Meirei_Circle_lp
+
+### EVENT NAMES (Retla_Arts071_Meirei_Sphere.bnk)
+Retla_Arts071_Meirei_Sphere
+
+### EVENT NAMES (Retla_Arts071_Meirei_Step.bnk)
+Retla_Arts071_Meirei_Step
+
+### EVENT NAMES (Retla_Arts072_Touketsu.bnk)
+Retla_Arts072_Touketsu
+
+### EVENT NAMES (Retla_Arts072_Touketsu_Circle_lp.bnk)
+Retla_Arts072_Touketsu_Circle_lp
+
+### EVENT NAMES (Retla_Arts072_Touketsu_Sphere.bnk)
+Retla_Arts072_Touketsu_Sphere
+
+### EVENT NAMES (Retla_Arts072_Touketsu_Step.bnk)
+Retla_Arts072_Touketsu_Step
+
+### EVENT NAMES (Retla_Arts080_Onibi.bnk)
+Retla_Arts080_Onibi
+
+### EVENT NAMES (Retla_Arts080_Onibi_Fireball_lp.bnk)
+Retla_Arts080_Onibi_Fireball_lp
+
+### EVENT NAMES (Retla_Arts080_Onibi_Jump.bnk)
+Retla_Arts080_Onibi_Jump
+
+### EVENT NAMES (Retla_Arts081_Muhyou.bnk)
+Retla_Arts081_Muhyou
+
+### EVENT NAMES (Retla_Arts081_Muhyou_Iceball_lp.bnk)
+Retla_Arts081_Muhyou_Iceball_lp
+
+### EVENT NAMES (Retla_Arts081_Muhyou_Jump.bnk)
+Retla_Arts081_Muhyou_Jump
+
+### EVENT NAMES (Retla_Arts082_Raijin.bnk)
+Retla_Arts082_Raijin
+
+### EVENT NAMES (Retla_Arts082_Raijin_Jump.bnk)
+Retla_Arts082_Raijin_Jump
+
+### EVENT NAMES (Retla_Arts082_Raijin_Thunderball_lp.bnk)
+Retla_Arts082_Raijin_Thunderball_lp
+
+### EVENT NAMES (Retla_Arts090_Kerihibana.bnk)
+Retla_Arts090_Kerihibana
+
+### EVENT NAMES (Retla_Arts090_Kerihibana_Explosion.bnk)
+Retla_Arts090_Kerihibana_Explosion
+
+### EVENT NAMES (Retla_Arts090_Kerihibana_Kick.bnk)
+Retla_Arts090_Kerihibana_Kick
+
+### EVENT NAMES (Retla_Arts091_Senkou.bnk)
+Retla_Arts091_Senkou
+
+### EVENT NAMES (Retla_Arts091_Senkou_Explosion.bnk)
+Retla_Arts091_Senkou_Explosion
+
+### EVENT NAMES (Retla_Arts091_Senkou_Kick.bnk)
+Retla_Arts091_Senkou_Kick
+
+### EVENT NAMES (Retla_Arts100_Fuujin.bnk)
+Retla_Arts100_Fuujin
+
+### EVENT NAMES (Retla_Arts100_Fuujin_Jump.bnk)
+Retla_Arts100_Fuujin_Jump
+
+### EVENT NAMES (Retla_Arts100_Fuujin_Storm.bnk)
+Retla_Arts100_Fuujin_Storm
+
+### EVENT NAMES (Retla_Arts101_Fuujinengeki.bnk)
+Retla_Arts101_Fuujinengeki
+
+### EVENT NAMES (Retla_Arts101_Fuujinengeki_Jump.bnk)
+Retla_Arts101_Fuujinengeki_Jump
+
+### EVENT NAMES (Retla_Arts101_Fuujinengeki_Storm.bnk)
+Retla_Arts101_Fuujinengeki_Storm
+
+### EVENT NAMES (Retla_Arts102_Seirangeki.bnk)
+Retla_Arts102_Seirangeki
+
+### EVENT NAMES (Retla_Arts102_Seirangeki_Jump.bnk)
+Retla_Arts102_Seirangeki_Jump
+
+### EVENT NAMES (Retla_Arts102_Seirangeki_Storm.bnk)
+Retla_Arts102_Seirangeki_Storm
+
+### EVENT NAMES (Retla_Mtn01_Walk.bnk)
+Retla_Mtn01_Walk
+
+### EVENT NAMES (Retla_Mtn02_Step_Just.bnk)
+Retla_Mtn02_Step_Just
+
+### EVENT NAMES (Retla_Mtn03_SideStep.bnk)
+Retla_Mtn03_SideStep
+
+### EVENT NAMES (Retla_Mtn04_Damaged02.bnk)
+Retla_Mtn04_Damaged02
+
+### EVENT NAMES (Retla_Mtn04_Damaged03.bnk)
+Retla_Mtn04_Damaged03
+
+### EVENT NAMES (Retla_Mtn05_Down02.bnk)
+Retla_Mtn05_Down02
+
+### EVENT NAMES (Retla_Mtn05_Down03.bnk)
+Retla_Mtn05_Down03
+
+### EVENT NAMES (Retla_Mtn06_Shiled01_Blocked.bnk)
+Retla_Mtn06_Shiled01_Blocked
+
+### EVENT NAMES (Retla_Mtn06_Shiled02_Blocked_Just.bnk)
+Retla_Mtn06_Shiled02_Blocked_Just
+
+### EVENT NAMES (Retla_Mtn06_Shiled03_Shield_Burst.bnk)
+Retla_Mtn06_Shiled03_Shield_Burst
+
+### VARIABLE NAMES (Retla_Mtn06_Shiled03_Shield_Burst.bnk)
+BurstDamageRate
+
+### VALUE NAMES (Retla_Mtn06_Shiled03_Shield_Burst.bnk)
+Level1
+Level2
+Level3
+
+### EVENT NAMES (Retla_Mtn06_Shiled04_Shield_Off.bnk)
+Retla_Mtn06_Shiled04_Shield_Off
+
+### EVENT NAMES (Sys_Battle_Start03.bnk)
+Sys_Battle_Start03
+
+### SFX NAMES (Sys_Battle_Start03.bnk)
+Have_U_Ever_Been_Outside
+Octave_Down
+Room_Small
+Small_Tiled_Room1
+
+### VARIABLE NAMES (Sys_Battle_Start03.bnk)
+GroundTexture
+
+### VALUE NAMES (Sys_Battle_Start03.bnk)
+Glasses
+GravelM
+GravelS
+River
+Snow
+Stone
+Wood
+
+### EVENT NAMES (Sys_Battle_Start04.bnk)
+Sys_Battle_Start04
+
+### SFX NAMES (Sys_Battle_Start04.bnk)
+Have_U_Ever_Been_Outside
+Octave_Down
+Room_Small
+Small_Tiled_Room1
+
+### VARIABLE NAMES (Sys_Battle_Start04.bnk)
+GroundTexture
+
+### VALUE NAMES (Sys_Battle_Start04.bnk)
+Glasses
+GravelM
+GravelS
+River
+Snow
+Stone
+Wood
+
+### EVENT NAMES (Sys_Battle_Start05.bnk)
+Sys_Battle_Start05
+
+### SFX NAMES (Sys_Battle_Start05.bnk)
+Have_U_Ever_Been_Outside
+Octave_Down
+Room_Small
+Small_Tiled_Room1
+
+### VARIABLE NAMES (Sys_Battle_Start05.bnk)
+GroundTexture
+
+### VALUE NAMES (Sys_Battle_Start05.bnk)
+Glasses
+GravelM
+GravelS
+River
+Snow
+Stone
+Wood
+
+### EVENT NAMES (Sys_Battle_Victory03.bnk)
+Sys_Battle_Victory03
+
+### EVENT NAMES (Sys_Battle_Victory04.bnk)
+Sys_Battle_Victory04
+
+### EVENT NAMES (Sys_Battle_VictoryBoss01.bnk)
+Sys_Battle_VictoryBoss01
+
+### EVENT NAMES (Sys_Battle_VictoryBoss02.bnk)
+Sys_Battle_VictoryBoss02
+
+### EVENT NAMES (Sys_Battle_VictoryBoss03.bnk)
+Sys_Battle_VictoryBoss03
+
+### EVENT NAMES (Sys_Enemy_Defeat01.bnk)
+Sys_Enemy_Defeat01
+
+### EVENT NAMES (Sys_Enemy_Defeat02.bnk)
+Sys_Enemy_Defeat02
+
+### EVENT NAMES (Sys_Enemy_Defeat03.bnk)
+Sys_Enemy_Defeat03
+
+### EVENT NAMES (Sys_Enemy_Hit_Dark_01.bnk)
+Sys_Enemy_Hit_Dark_01
+
+### EVENT NAMES (Sys_Enemy_Hit_Dark_02.bnk)
+Sys_Enemy_Hit_Dark_02
+
+### EVENT NAMES (Sys_Enemy_Hit_Fire_01.bnk)
+Sys_Enemy_Hit_Fire_01
+
+### EVENT NAMES (Sys_Enemy_Hit_Fire_02.bnk)
+Sys_Enemy_Hit_Fire_02
+
+### EVENT NAMES (Sys_Enemy_Hit_Ice_01.bnk)
+Sys_Enemy_Hit_Ice_01
+
+### EVENT NAMES (Sys_Enemy_Hit_Ice_02.bnk)
+Sys_Enemy_Hit_Ice_02
+
+### EVENT NAMES (Sys_Enemy_Hit_Impact_01.bnk)
+Sys_Enemy_Hit_Impact_01
+
+### EVENT NAMES (Sys_Enemy_Hit_Impact_02.bnk)
+Sys_Enemy_Hit_Impact_02
+
+### EVENT NAMES (Sys_Enemy_Hit_Light_01.bnk)
+Sys_Enemy_Hit_Light_01
+
+### EVENT NAMES (Sys_Enemy_Hit_Light_02.bnk)
+Sys_Enemy_Hit_Light_02
+
+### EVENT NAMES (Sys_Enemy_Hit_Slash_01.bnk)
+Sys_Enemy_Hit_Slash_01
+
+### EVENT NAMES (Sys_Enemy_Hit_Slash_02.bnk)
+Sys_Enemy_Hit_Slash_02
+
+### EVENT NAMES (Sys_Enemy_Hit_Thunder_01.bnk)
+Sys_Enemy_Hit_Thunder_01
+
+### EVENT NAMES (Sys_Enemy_Hit_Thunder_02.bnk)
+Sys_Enemy_Hit_Thunder_02
+
+### EVENT NAMES (Sys_LockOn_Acquire.bnk)
+Sys_LockOn_Acquire
+
+### EVENT NAMES (Sys_LockOn_Release.bnk)
+Sys_LockOn_Release
+
+### EVENT NAMES (Sys_LockOn_SwitchTarget.bnk)
+Sys_LockOn_SwitchTarget
+
+### EVENT NAMES (Sys_OVA_Lev02_Activation.bnk)
+Sys_OVA_Lev02_Activation
+
+### SFX NAMES (Sys_OVA_Lev02_Activation.bnk)
+Fear_no_Evil
+One_Tap_Quarter_Second
+
+### EVENT NAMES (Sys_OVA_Lev03_Activation.bnk)
+Sys_OVA_Lev03_Activation
+
+### SFX NAMES (Sys_OVA_Lev03_Activation.bnk)
+Fear_no_Evil
+One_Tap_Quarter_Second
+
+### EVENT NAMES (Sys_OVT_Lev02_Activation.bnk)
+Sys_OVT_Lev02_Activation
+
+### SFX NAMES (Sys_OVT_Lev02_Activation.bnk)
+Chorus_Like
+Three_Voices
+
+### EVENT NAMES (Sys_OVT_Lev03_Activation.bnk)
+Sys_OVT_Lev03_Activation
+
+### SFX NAMES (Sys_OVT_Lev03_Activation.bnk)
+Chorus_Like
+Three_Voices
+
+### EVENT NAMES (Sys_Tutorial_Failed.bnk)
+Sys_Tutorial_Failed
+
+### EVENT NAMES (Sys_Tutorial_Step_01.bnk)
+Sys_Tutorial_Step_01
+
+### EVENT NAMES (Sys_Tutorial_Step_02.bnk)
+Sys_Tutorial_Step_02
+
+### EVENT NAMES (Sys_Tutorial_Step_03.bnk)
+Sys_Tutorial_Step_03
+
+### EVENT NAMES (Sys_Tutorial_Step_04.bnk)
+Sys_Tutorial_Step_04
+
+### EVENT NAMES (Sys_Tutorial_Step_05.bnk)
+Sys_Tutorial_Step_05
+
+### EVENT NAMES (Sys_Tutorial_Success.bnk)
+Sys_Tutorial_Success
+
+### EVENT NAMES (TitleSounds.bnk)
+Play_TitleBGM
+Stop_TitleBGM
+
+### EVENT NAMES (Title_GameStart.bnk)
+Title_GameStart
+
+### EVENT NAMES (VO_Battle.bnk)
+Vo00_Retla_Arts000_Gourai
+Vo00_Retla_Arts001_Goumei
+Vo00_Retla_Arts010_Shichisen
+Vo00_Retla_Arts011_Meikou
+Vo00_Retla_Arts012_Ensen
+Vo00_Retla_Arts020_Koretsu
+Vo00_Retla_Arts021_Hyousou
+Vo00_Retla_Arts022_Raisou
+Vo00_Retla_Arts030_Yorukagura
+Vo00_Retla_Arts031_Enbu
+Vo00_Retla_Arts032_Hyouka
+Vo00_Retla_Arts040_Gekko
+Vo00_Retla_Arts041_Shingetsu
+Vo00_Retla_Arts042_Zero
+Vo00_Retla_Arts043_Utsuro
+Vo00_Retla_Arts050_Hyohajin
+Vo00_Retla_Arts051_Enha
+Vo00_Retla_Arts052_Raiha
+Vo00_Retla_Arts060_Kaikikyaku
+Vo00_Retla_Arts061_Kikoukaikyaku
+Vo00_Retla_Arts062_GouraiKaikyaku
+Vo00_Retla_Arts063_Mettsui
+Vo00_Retla_Arts070_Hekirekifuro
+Vo00_Retla_Arts071_Meirei
+Vo00_Retla_Arts072_Touketsu
+Vo00_Retla_Arts080_Onibimatoi
+Vo00_Retla_Arts081_Muhyou
+Vo00_Retla_Arts082_Raijin
+Vo00_Retla_Arts090_Kerihibana
+Vo00_Retla_Arts091_Senkou
+Vo00_Retla_Arts100_Fujingeki
+Vo00_Retla_Arts101_Fuujinengeki
+Vo00_Retla_Arts102_Seirangeki
+Vo00_Retla_Battle_BossVictory01
+Vo00_Retla_Battle_BossVictory02
+Vo00_Retla_Battle_BossVictory03
+Vo00_Retla_Battle_Victory01
+Vo00_Retla_Battle_Victory02
+Vo00_Retla_Battle_Victory03
+Vo00_Retla_Battle_Victory04
+Vo00_Retla_BattleStart01
+Vo00_Retla_BattleStart02
+Vo00_Retla_BattleStart03
+Vo00_Retla_BattleStart04
+Vo00_Retla_BattleStart05
+Vo00_Retla_Damaged01
+Vo00_Retla_Damaged02
+Vo00_Retla_Damaged03
+Vo00_Retla_LevelUp
+Vo00_Retla_LockAtked
+Vo00_Retla_LowHP_Alert
+Vo00_Retla_Mtn_Dodge
+Vo00_Retla_Mtn_Downed
+Vo00_Retla_Mtn_JustDogde
+Vo00_Retla_Mtn_JustShielded
+Vo00_Retla_Mtn_NrmlAtk01
+Vo00_Retla_Mtn_NrmlAtk02
+Vo00_Retla_Mtn_NrmlAtk03
+Vo00_Retla_Mtn_NrmlAtk04
+Vo00_Retla_Mtn_NrmlAtk05
+Vo00_Retla_Mtn_PowAtk01
+Vo00_Retla_Mtn_PowAtk02
+Vo00_Retla_Mtn_PowAtk03
+Vo00_Retla_Mtn_Shield
+Vo00_Retla_Mtn_ShieldBreaked
+Vo00_Retla_Mtn_ShieldBurst
+Vo00_Retla_Mtn_ShieldReturn
+Vo00_Retla_OVA_Lev01_Activation
+Vo00_Retla_OVA_Lev02_Activation
+Vo00_Retla_OVA_Lev03_Activation
+Vo00_Retla_OVT_Lev01_Activation
+Vo00_Retla_OVT_Lev02_Activation
+Vo00_Retla_OVT_Lev03_Activation
+Vo00_Retla_React_EliteDefeated
+Vo00_Retla_React_EnemyBreaked
+Vo00_Retla_React_WaveArrival
+Vo00_Retla_Tension100
+Vo00_Retla_Tension200
+Vo00_Retla_Tension300
+Vo00_Retla_Test_Volume
+
+### EVENT NAMES (VO_Dungeon.bnk)
+Vo00_Retla_EventRoom_Portal
+Vo00_Retla_EventRoom_Random_Neg
+Vo00_Retla_EventRoom_Random_Pos
+Vo00_Retla_EventRoom_Rest
+Vo00_Retla_EventRoom_Sakura
+Vo00_Retla_EventRoom_Shop
+Vo00_Retla_EventRoom_Shop_Special
+Vo00_Retla_EventRoom_Treasure
+Vo00_Retla_Mtn_Square_Move
+Vo00_Retla_React_Apply_Dark
+Vo00_Retla_React_Apply_Fire
+Vo00_Retla_React_Apply_Ice
+Vo00_Retla_React_Apply_Light
+Vo00_Retla_React_Apply_Thunder
+Vo00_Retla_React_DamageField
+Vo00_Retla_React_DemonAppearance
+Vo00_Retla_React_DemonClosed
+Vo00_Retla_React_DepthEffected
+Vo00_Retla_React_Enter_SpFloor
+Vo00_Retla_React_Option
+Vo00_Retla_React_Pulled
+Vo00_Retla_React_Receive_Dark
+Vo00_Retla_React_Receive_Fire
+Vo00_Retla_React_Receive_Ice
+Vo00_Retla_React_Receive_Light
+Vo00_Retla_React_Receive_Thunder
+Vo00_Retla_React_Square_Battle
+Vo00_Retla_React_Square_Event
+Vo00_Retla_React_Square_Stairs
+Vo00_Retla_Square_Decide
+Vo00_Retla_Sys_Dialogue
+Vo00_Retla_Sys_SelectEvent
+
+### EVENT NAMES (VO_General.bnk)
+Vo00_Retla_ItemGet_Rank_A
+Vo00_Retla_ItemGet_Rank_B
+Vo00_Retla_ItemGet_Rank_C
+Vo00_Retla_ItemGet_Rank_General
+Vo00_Retla_ItemGet_Rank_S
+Vo00_Retla_ItemGet_Rank_SS
+Vo00_Retla_ItemGet_Rank_Z
+Vo00_Retla_Lobby_HighDifficulty
+Vo00_Retla_Lobby_Idle_01
+Vo00_Retla_Lobby_Idle_02
+Vo00_Retla_Lobby_Idle_03
+Vo00_Retla_Lobby_Idle_04
+Vo00_Retla_Lobby_Return
+Vo00_Retla_Lobby_Select_Start
+Vo00_Retla_Lobby_Select_Trial
+Vo00_Retla_Lobby_StartChallenge
+Vo00_Retla_Mtn_Idle_01
+Vo00_Retla_Mtn_Idle_02
+Vo00_Retla_Mtn_Idle_03
+Vo00_Retla_Mtn_Idle_LowHP_01
+Vo00_Retla_Mtn_Idle_LowHP_02
+Vo00_Retla_Mtn_Idle_LowHP_03
+Vo00_Retla_Mtn_Transition
+Vo00_Retla_OneMore
+Vo00_Retla_React_MyStatus
+Vo00_Retla_Sys_SelectAttribute
+Vo00_Retla_Tutorial_Finish
+Vo00_Retla_Tutorial_Retry
+Vo00_Retla_Tutorial_Start
+
+### EVENT NAMES (Vo00_Retla_Arts001_Goumei.bnk)
+Vo00_Retla_Arts001_Goumei
+
+### EVENT NAMES (Vo00_Retla_Arts011_Meikou.bnk)
+Vo00_Retla_Arts011_Meikou
+
+### EVENT NAMES (Vo00_Retla_Arts012_Ensen.bnk)
+Vo00_Retla_Arts012_Ensen
+
+### EVENT NAMES (Vo00_Retla_Arts021_Hyousou.bnk)
+Vo00_Retla_Arts021_Hyousou
+
+### EVENT NAMES (Vo00_Retla_Arts022_Raisou.bnk)
+Vo00_Retla_Arts022_Raisou
+
+### EVENT NAMES (Vo00_Retla_Arts031_Enbu.bnk)
+Vo00_Retla_Arts031_Enbu
+
+### EVENT NAMES (Vo00_Retla_Arts032_Hyouka.bnk)
+Vo00_Retla_Arts032_Hyouka
+
+### EVENT NAMES (Vo00_Retla_Arts041_Shingetsu.bnk)
+Vo00_Retla_Arts041_Shingetsu
+
+### EVENT NAMES (Vo00_Retla_Arts042_Zero.bnk)
+Vo00_Retla_Arts042_Zero
+
+### EVENT NAMES (Vo00_Retla_Arts043_Utsuro.bnk)
+Vo00_Retla_Arts043_Utsuro
+
+### EVENT NAMES (Vo00_Retla_Arts050_Hyohajin.bnk)
+Vo00_Retla_Arts050_Hyohajin
+
+### EVENT NAMES (Vo00_Retla_Arts051_Enha.bnk)
+Vo00_Retla_Arts051_Enha
+
+### EVENT NAMES (Vo00_Retla_Arts052_Raiha.bnk)
+Vo00_Retla_Arts052_Raiha
+
+### EVENT NAMES (Vo00_Retla_Arts061_Kikoukaikyaku.bnk)
+Vo00_Retla_Arts061_Kikoukaikyaku
+
+### EVENT NAMES (Vo00_Retla_Arts062_GouraiKaikyaku.bnk)
+Vo00_Retla_Arts062_GouraiKaikyaku
+
+### EVENT NAMES (Vo00_Retla_Arts063_Mettsui.bnk)
+Vo00_Retla_Arts063_Mettsui
+
+### EVENT NAMES (Vo00_Retla_Arts070_Hekirekifuro.bnk)
+Vo00_Retla_Arts070_Hekirekifuro
+
+### EVENT NAMES (Vo00_Retla_Arts071_Meirei.bnk)
+Vo00_Retla_Arts071_Meirei
+
+### EVENT NAMES (Vo00_Retla_Arts072_Touketsu.bnk)
+Vo00_Retla_Arts072_Touketsu
+
+### EVENT NAMES (Vo00_Retla_Arts080_Onibimatoi.bnk)
+Vo00_Retla_Arts080_Onibimatoi
+
+### EVENT NAMES (Vo00_Retla_Arts081_Muhyou.bnk)
+Vo00_Retla_Arts081_Muhyou
+
+### EVENT NAMES (Vo00_Retla_Arts082_Raijin.bnk)
+Vo00_Retla_Arts082_Raijin
+
+### EVENT NAMES (Vo00_Retla_Arts090_Kerihibana.bnk)
+Vo00_Retla_Arts090_Kerihibana
+
+### EVENT NAMES (Vo00_Retla_Arts091_Senkou.bnk)
+Vo00_Retla_Arts091_Senkou
+
+### EVENT NAMES (Vo00_Retla_Arts100_Fujingeki.bnk)
+Vo00_Retla_Arts100_Fujingeki
+
+### EVENT NAMES (Vo00_Retla_Arts101_Fuujinengeki.bnk)
+Vo00_Retla_Arts101_Fuujinengeki
+
+### EVENT NAMES (Vo00_Retla_Arts102_Seirangeki.bnk)
+Vo00_Retla_Arts102_Seirangeki
+
+### EVENT NAMES (Vo00_Retla_BattleStart03.bnk)
+Vo00_Retla_BattleStart03
+
+### EVENT NAMES (Vo00_Retla_BattleStart04.bnk)
+Vo00_Retla_BattleStart04
+
+### EVENT NAMES (Vo00_Retla_BattleStart05.bnk)
+Vo00_Retla_BattleStart05
+
+### EVENT NAMES (Vo00_Retla_Battle_BossVictory01.bnk)
+Vo00_Retla_Battle_BossVictory01
+
+### EVENT NAMES (Vo00_Retla_Battle_BossVictory02.bnk)
+Vo00_Retla_Battle_BossVictory02
+
+### EVENT NAMES (Vo00_Retla_Battle_BossVictory03.bnk)
+Vo00_Retla_Battle_BossVictory03
+
+### EVENT NAMES (Vo00_Retla_Battle_Victory03.bnk)
+Vo00_Retla_Battle_Victory03
+
+### EVENT NAMES (Vo00_Retla_Battle_Victory04.bnk)
+Vo00_Retla_Battle_Victory04
+
+### EVENT NAMES (Vo00_Retla_EventRoom_Portal.bnk)
+Vo00_Retla_EventRoom_Portal
+
+### EVENT NAMES (Vo00_Retla_EventRoom_Random_Neg.bnk)
+Vo00_Retla_EventRoom_Random_Neg
+
+### EVENT NAMES (Vo00_Retla_EventRoom_Random_Pos.bnk)
+Vo00_Retla_EventRoom_Random_Pos
+
+### EVENT NAMES (Vo00_Retla_EventRoom_Rest.bnk)
+Vo00_Retla_EventRoom_Rest
+
+### EVENT NAMES (Vo00_Retla_EventRoom_Sakura.bnk)
+Vo00_Retla_EventRoom_Sakura
+
+### EVENT NAMES (Vo00_Retla_EventRoom_Shop.bnk)
+Vo00_Retla_EventRoom_Shop
+
+### EVENT NAMES (Vo00_Retla_EventRoom_Shop_Special.bnk)
+Vo00_Retla_EventRoom_Shop_Special
+
+### EVENT NAMES (Vo00_Retla_EventRoom_Treasure.bnk)
+Vo00_Retla_EventRoom_Treasure
+
+### EVENT NAMES (Vo00_Retla_Lobby_HighDifficulty.bnk)
+Vo00_Retla_Lobby_HighDifficulty
+
+### EVENT NAMES (Vo00_Retla_Lobby_Idle_01.bnk)
+Vo00_Retla_Lobby_Idle_01
+
+### EVENT NAMES (Vo00_Retla_Lobby_Idle_02.bnk)
+Vo00_Retla_Lobby_Idle_02
+
+### EVENT NAMES (Vo00_Retla_Lobby_Idle_03.bnk)
+Vo00_Retla_Lobby_Idle_03
+
+### EVENT NAMES (Vo00_Retla_Lobby_Idle_04.bnk)
+Vo00_Retla_Lobby_Idle_04
+
+### EVENT NAMES (Vo00_Retla_Lobby_Return.bnk)
+Vo00_Retla_Lobby_Return
+
+### EVENT NAMES (Vo00_Retla_Lobby_Select_Start.bnk)
+Vo00_Retla_Lobby_Select_Start
+
+### EVENT NAMES (Vo00_Retla_Lobby_Select_Trial.bnk)
+Vo00_Retla_Lobby_Select_Trial
+
+### EVENT NAMES (Vo00_Retla_Lobby_StartChallenge.bnk)
+Vo00_Retla_Lobby_StartChallenge
+
+### EVENT NAMES (Vo00_Retla_Mtn_Idle_01.bnk)
+Vo00_Retla_Mtn_Idle_01
+
+### EVENT NAMES (Vo00_Retla_Mtn_Idle_02.bnk)
+Vo00_Retla_Mtn_Idle_02
+
+### EVENT NAMES (Vo00_Retla_Mtn_Idle_03.bnk)
+Vo00_Retla_Mtn_Idle_03
+
+### EVENT NAMES (Vo00_Retla_Mtn_Idle_LowHP_01.bnk)
+Vo00_Retla_Mtn_Idle_LowHP_01
+
+### EVENT NAMES (Vo00_Retla_Mtn_Idle_LowHP_02.bnk)
+Vo00_Retla_Mtn_Idle_LowHP_02
+
+### EVENT NAMES (Vo00_Retla_Mtn_Idle_LowHP_03.bnk)
+Vo00_Retla_Mtn_Idle_LowHP_03
+
+### EVENT NAMES (Vo00_Retla_OVA_Lev02_Activation.bnk)
+Vo00_Retla_OVA_Lev02_Activation
+
+### EVENT NAMES (Vo00_Retla_OVA_Lev03_Activation.bnk)
+Vo00_Retla_OVA_Lev03_Activation
+
+### EVENT NAMES (Vo00_Retla_OVT_Lev02_Activation.bnk)
+Vo00_Retla_OVT_Lev02_Activation
+
+### EVENT NAMES (Vo00_Retla_OVT_Lev03_Activation.bnk)
+Vo00_Retla_OVT_Lev03_Activation
+
+### EVENT NAMES (Vo00_Retla_OneMore.bnk)
+Vo00_Retla_OneMore
+
+### EVENT NAMES (Vo00_Retla_React_Apply_Dark.bnk)
+Vo00_Retla_React_Apply_Dark
+
+### EVENT NAMES (Vo00_Retla_React_Apply_Fire.bnk)
+Vo00_Retla_React_Apply_Fire
+
+### EVENT NAMES (Vo00_Retla_React_Apply_Ice.bnk)
+Vo00_Retla_React_Apply_Ice
+
+### EVENT NAMES (Vo00_Retla_React_Apply_Light.bnk)
+Vo00_Retla_React_Apply_Light
+
+### EVENT NAMES (Vo00_Retla_React_Apply_Thunder.bnk)
+Vo00_Retla_React_Apply_Thunder
+
+### EVENT NAMES (Vo00_Retla_React_DamageField.bnk)
+Vo00_Retla_React_DamageField
+
+### EVENT NAMES (Vo00_Retla_React_Enter_SpFloor.bnk)
+Vo00_Retla_React_Enter_SpFloor
+
+### EVENT NAMES (Vo00_Retla_React_Option.bnk)
+Vo00_Retla_React_Option
+
+### EVENT NAMES (Vo00_Retla_React_Pulled.bnk)
+Vo00_Retla_React_Pulled
+
+### EVENT NAMES (Vo00_Retla_React_Receive_Dark.bnk)
+Vo00_Retla_React_Receive_Dark
+
+### EVENT NAMES (Vo00_Retla_React_Receive_Fire.bnk)
+Vo00_Retla_React_Receive_Fire
+
+### EVENT NAMES (Vo00_Retla_React_Receive_Ice.bnk)
+Vo00_Retla_React_Receive_Ice
+
+### EVENT NAMES (Vo00_Retla_React_Receive_Light.bnk)
+Vo00_Retla_React_Receive_Light
+
+### EVENT NAMES (Vo00_Retla_React_Receive_Thunder.bnk)
+Vo00_Retla_React_Receive_Thunder
+
+### EVENT NAMES (Vo00_Retla_Tension200.bnk)
+Vo00_Retla_Tension200
+
+### EVENT NAMES (Vo00_Retla_Tension300.bnk)
+Vo00_Retla_Tension300
+
+### EVENT NAMES (Vo00_Retla_Test_Volume.bnk)
+Vo00_Retla_Test_Volume
+
+### EVENT NAMES (Vo00_Retla_Tutorial_Finish.bnk)
+Vo00_Retla_Tutorial_Finish
+
+### EVENT NAMES (Vo00_Retla_Tutorial_Retry.bnk)
+Vo00_Retla_Tutorial_Retry
+
+### EVENT NAMES (Vo00_Retla_Tutorial_Start.bnk)
+Vo00_Retla_Tutorial_Start
+
+### EVENT NAMES (Vo00_Retla_Tutorial_Success.bnk)
+Vo00_Retla_Tutorial_Success
