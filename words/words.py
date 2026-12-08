@@ -613,7 +613,23 @@ class WordsLoader():
                     combo = joiner.join(subitems)
                     combos.append(combo)
 
-        if not combos:
+        if self._args.format_auto_caps:
+            # replace pieces inside each subword when caps change: play_BgmMissions > play_%sMissions, play_Bgm%s
+            for i, subword in enumerate(subwords):
+                pieces = self._split_caps(subword)
+                if len(pieces) < 2:
+                    continue
+                for j in range(len(pieces)):
+                    subpieces = list(pieces)
+                    subpieces[j] = mark
+                    subitems = list(subwords)
+                    subitems[i] = b''.join(subpieces)
+                    combo = joiner.join(subitems)
+                    combos.append(combo)
+
+        # usually autoformats set 'combos' above, but -fac may not make any
+        auto_modes = self._args.format_auto_prefix or self._args.format_auto_suffix or self._args.format_auto_mix or self._args.format_auto_caps
+        if not auto_modes: #not combos
             # blah_blah_blah > %s_blah_blah_blah, blah_%s_blah_blah, blah_blah_%s_blah, blah_blah_blah_%s
             for i in range(len(subwords)):
                 items = itertools.combinations(subwords, i + 1)
@@ -732,7 +748,7 @@ class WordsLoader():
         if self._args.join_blank:
             joiner = b''
         if self._args.joiner:
-            joiner = self._args.joiner
+            joiner = self._args.joiner.encode('utf-8')
         return joiner
 
     def _get_format_joiner(self):
@@ -740,7 +756,7 @@ class WordsLoader():
         #if self._args.join_blank:
         #    joiner = b''
         if self._args.format_joiner:
-            joiner = self._args.format_joiner
+            joiner = self._args.format_joiner.encode('utf-8')
         return joiner
 
     def _add_word(self, elem):
@@ -856,27 +872,34 @@ class WordsLoader():
 
         return True
 
-    # converts getBlah > get_blah (will be transformed later if needed)
-    def _transform_caps(self, elem):
+    # splits by caps/numbers: getBlah > get + Blah / Mission03Boss > Mission + 03 + Boss
+    def _split_caps(self, elem):
         if not elem or len(elem) == 0:
-            return elem
+            return [elem]
 
         if elem.islower() or elem.isupper():
-            return elem
+            return [elem]
 
+        pieces = []
         curr = b''
         prev = b''
         for letter in elem:
             letter_b = bytes([letter])
             if letter_b.isupper() or letter_b.isdigit():
-                if prev.islower():
-                    curr += b'_'
-                curr += letter_b.lower()
-            else:
-                curr += letter_b
+                if prev.islower() or (prev.isdigit() and letter_b.isupper()):
+                    pieces.append(curr)
+                    curr = b''
+            curr += letter_b
             prev = letter_b
+        pieces.append(curr)
 
-        return curr
+        return pieces
+
+    # converts getBlah > get_Blah, Mission03Boss > Mission_03_Boss (may be split later)
+    def _transform_caps(self, elem):
+        if not elem or elem.islower() or elem.isupper():
+            return elem
+        return b'_'.join(self._split_caps(elem))
 
     def _read_words_lines(self, infile):
         ts = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -1001,6 +1024,10 @@ class WordsLoader():
             # most of the time only makes sense to automake formats from wwnames and not ww.txt
             if self._args.format_auto and (self._parsing_wwnames or self._args.format_auto_all):
                 for elem in elems:
+                    # split caps before making auto-formats
+                    if self._args.format_split_caps:
+                        elem = self._transform_caps(elem)
+
                     if self._args.word_lowercase:
                         elem = elem.lower()
                     elif self._args.word_uppercase:
@@ -1743,6 +1770,8 @@ def parse():
 
     p.add_argument('-fa', '--format-auto',  help="Auto-makes format combos of (prefix)_%%s_(suffix)", action='store_true')
     p.add_argument('-fam','--format-auto-mix',     help="Autoformats mixes words like blah_blah_blah = blah_%%s_blah", action='store_true')
+    p.add_argument('-fac','--format-auto-caps',    help="Autoformats mixes caps words like blah_BlahBlah = blah_%%sBlah", action='store_true')
+    p.add_argument('-fsc','--format-split-caps',   help="Autoformats split caps first like blah_BlahBlah = blah_Blah_Blah", action='store_true')
     p.add_argument('-fap','--format-auto-prefix',  help="Autoformats include up to N prefix parts", type=int)
     p.add_argument('-fas','--format-auto-suffix',  help="Autoformats include up to N suffix parts", type=int)
     p.add_argument('-faa','--format-auto-all',     help="Autoformats includes words from extra -i lists rather than just wwnames", action='store_true')
@@ -1770,7 +1799,7 @@ def parse():
     args = p.parse_args()
 
     # simplify
-    if args.format_auto_prefix or args.format_auto_suffix or args.format_auto_mix:
+    if args.format_auto_prefix or args.format_auto_suffix or args.format_auto_mix or args.format_auto_caps:
         args.format_auto = True
 
     cb = args.combinations
