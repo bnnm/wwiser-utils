@@ -2321,8 +2321,8 @@ SE_Battle_Volume
 SE_pan1P
 SE_System_Volume
 TOTAL_Volume
+Tset
 Voice_Volume
-# 2583709965
 
 ### RTPC/GAME-VARIABLE NAMES (Init.bnk)
 BGM_Volume
@@ -15623,4 +15623,3 @@ Stop_VOICE_2P
 ### EVENT NAMES (UnMute_BGM.bnk)
 UnMute_BGM
 
-#2583709965  : Tset
