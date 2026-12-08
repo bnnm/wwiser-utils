@@ -273,73 +273,19 @@ class WordsCombinator():
         # pre-loaded
         return self._formats.values()
 
-    def _get_permutations(self):
-        #joiners = self._joiners
-        #combinations = len(self._sections)
-
-        parts = []
-        for i, section in enumerate(self._sections):
-            # .values() = original, .keys() = transformed
-            words = section.keys()
-
-            parts.append(words)
-
-            # prepare [words, joiner, words, joiner, ...]
-            #if i < combinations - 1 and joiners:
-            #    parts.append(joiners)
-
-        elems = itertools.product(*parts)
-        return elems
-
-    def _get_combinations(self):
-        #joiners = self._joiners
-        combinations = int(self._args.combinations)
-
+    # words per level, combined as: level 1 + joiner + level 2 + ...
+    # - permutations: one section per level
+    # - combinations: same words N times
+    # - single words: one level
+    def get_levels(self):
         # .values() = original, .keys() = transformed
-        words = self._words.keys()
-
-        if self._args.combinations_unique:
-            elems = itertools.permutations(words, r=combinations)
-            # not appropriate due to removed elems
-            #elems = itertools.combinations(words, r=combinations)
-            #elems = itertools.combinations_with_replacement(words, r=combinations)
-        else:
-            parts = []
-            for i in range(combinations):
-                parts.append(words)
-
-                # prepare [words, joiner, words, joiner, ...]
-                #if i < combinations - 1 and joiners:
-                #    parts.append(joiners)
-
-            elems = itertools.product(*parts)
-
-            # without joiners
-            #elems = itertools.product(words, repeat=combinations)
-
-        return elems
-
-    def _get_basewords(self):
-        # .values() = original, .keys() = transformed
-        words = self._words.keys()
-
-        return words
-
-    def get_combos(self):
-
-        # huge memory consumption, not iterator
-        #words = ["_".join(x) for x in self._get_xxx()]
-
         if self._args.permutations:
-            words = self._get_permutations()
-        elif self._args.combinations:
-            words = self._get_combinations()
-        else:
-            words = self._get_basewords()
+            return [list(section.keys()) for section in self._sections]
 
-        #self.test(words)
-
-        return words
+        combinations = int(self._args.combinations or 1)
+        words = list(self._words.keys())
+        # array is a bit big but probably acceptable
+        return [words] * combinations
 
     def get_joiner(self):
         return self._joiners[0] if self._joiners else b''
@@ -1099,6 +1045,7 @@ class WordsLoader():
 #--------------------------------------------------------------------------
 
 class WordsReverser():
+    _PROGRESS_ADD = 20000000
 
     def __init__(self, args, hasher, loader):
         self._args = args
@@ -1137,10 +1084,7 @@ class WordsReverser():
 
             start_time = time.time()
             try:
-                if self._hasher.is_wwise():
-                    self._reverse_wwise(combinator)
-                else:
-                    self._reverse_common(combinator)
+                self._reverse_levels(combinator)
             except KeyboardInterrupt:
                 # mainly useful when one has multiple reversing flags in separate processes
                 print("forcefully stopped")
@@ -1160,13 +1104,13 @@ class WordsReverser():
         print("reversing done (%s, elapsed %ss)" % (ts, end_time - start_time))
 
 
-    # MAIN HASHING (inline'd with various microoptimizations, see comments)
+    # MAIN HASHING (last level of words, see _reverse_levels)
     #
-    # 'words' is a list on combos like ("aaa", "bbb") + formats "base_%s".
-    # Instead of hash("base_aaa_bbb") we can avoid str concat by doing
-    # hash("base_"), hash("aaa"), hash("_"), hash("bbb")
+    # 'words' is a list on combos like ("aaa", "bbb") + formats like "prefix_%s_suffix".
+    # Instead of hash("prefix_aaa_bbb_suffix") at once we can avoid concat and hash
+    # each level in steps: hash("prefix_") > hash("aaa") > hash("_") > hash("bbb") > hash("suffix")
     #
-    # micro-optimizations:
+    # micro-optimizations (some may be diminished by pypy):
     # - uses words as bytes (rather than encoding/decoding) for some speed up.
     # - local variables (slightly faster)
     # - inline'd hash (25-50% speed up). calling a static func as a var is slow, and object's method call even slower
@@ -1176,154 +1120,180 @@ class WordsReverser():
     # - ifs: could use separate functions to avoid ifs but don't seem much faster
     # - frozenset(reversables): no apparent changes
     # - reversables_in = reversables.__contains__: not noticeable, probably optimized out in pypy
-    # - in mode_combine, using word_iter = iter(word) to avoid if: not noticeable
-    # - in mode_combine, including joiners as part of the generator to void if: not noticeable
+    # - including joiners as part of the generator to void ifs: not noticeable
     # - don't check for skips first: its ~2-5% faster to hash + check, than check skips first (less common)
     # - unrolled words for combinations 2/3: ~<1% and ugly
-    def _reverse_wwise(self, combinator):
+    #
+    # possible optimizations:
+    # - calls to get_hash_update are slow-ish
+    # - appending suffix to last level words once per format, possibly faster in combos buy messy
+    # - grouping formats by prefix: hash last word once then each suffix
+    # - inlining the hash: done for wwise only (most common path)
+
+    # Same as _reverse_common with inline'd wwise FNV hash (25-50% faster as function calls are slow-ish).
+    def _reverse_wwise(self, words, hash, path, joiner, suffix, format_key):
         loader = self._loader
 
         # local variables, possibly faster
         no_fuzzy = self._args.fuzzy_disable
-        mode_combine = self._args.combinations or self._args.permutations
+        unique = self._args.combinations_unique and not self._args.permutations
         hash_fuzzy = 0
 
         reversables = loader._reversables
         fuzzies = loader._fuzzies
 
-        joiner = combinator.get_joiner()
-        formats = combinator.get_formats()
+        for word in words:
+            if unique and word in path:
+                continue
 
-        # info
-        progress_count = 0
-        progress_add = 20000000 #// len(formats)
-        progress_top = progress_add
+            subhash = hash
+            for namebyte in word:
+                subhash = ((subhash * 16777619) ^ namebyte) & 0xFFFFFFFF
+            if suffix:
+                for namebyte in suffix:
+                    subhash = ((subhash * 16777619) ^ namebyte) & 0xFFFFFFFF
 
-        for (format_key, _format, prefix, suffix, pre_hash) in formats:
-            #format, _, pre, suf, pre_hash = full_format #slightly slower?
-            combos = combinator.get_combos()
-            for word in combos:
-                # progress info, shouldn't affect performance too much and useful to see it's working
-                progress_count += 1
-                if progress_count == progress_top:
-                    progress_top += progress_add
-                    self.show_progress_info(progress_count, prefix, word, suffix)
+            #----------------------------------------------------------
 
+            if no_fuzzy:
+                if subhash not in reversables:
+                    continue
+            else:
+                hash_fuzzy = subhash & 0xFFFFFF00
+                if hash_fuzzy not in fuzzies:
+                    continue
 
-                hash = 2166136261 #base FNV hash
+            self._handle_match(tuple(path) + (word,), joiner, subhash, hash_fuzzy, format_key)
 
-                if prefix:
-                    hash = pre_hash
+        # progress info (per last level rather than per word)
+        self._progress_count += len(words)
+        if self._progress_count >= self._progress_top:
+            self._progress_top += self._PROGRESS_ADD
+            prefix = loader._formats[format_key][2]
+            self.show_progress_info(self._progress_count, prefix, tuple(path), suffix)
 
-                if mode_combine:
-                    # quick ignore non-hashable
-                    if not prefix and 0x30 <= word[0][0] <= 0x39: #.isdigit():
-                        continue
-
-                    for i, subword in enumerate(word):
-                        if i > 0:
-                            for namebyte in joiner:
-                                hash = ((hash * 16777619) ^ namebyte) & 0xFFFFFFFF
-                        for namebyte in subword:
-                            hash = ((hash * 16777619) ^ namebyte) & 0xFFFFFFFF
-
-                else:
-                    # quick ignore non-hashable
-                    #if not prefix and 0x30 <= word[0] <= 0x39: #.isdigit():
-                    #    continue
-
-                    for namebyte in word:
-                        hash = ((hash * 16777619) ^ namebyte) & 0xFFFFFFFF
-
-                if suffix:
-                    for namebyte in suffix:
-                        hash = ((hash * 16777619) ^ namebyte) & 0xFFFFFFFF
-
-                #----------------------------------------------------------
-
-                if no_fuzzy:
-                    if hash not in reversables:
-                        continue
-                else:
-                    hash_fuzzy = hash & 0xFFFFFF00
-                    if hash_fuzzy not in fuzzies:
-                        continue
-
-                self._handle_match(word, joiner, hash, hash_fuzzy, format_key)
-
-    # similar to the above, but less optimized
-    def _reverse_common(self, combinator):
+    def _reverse_common(self, words, hash, path, joiner, suffix, format_key):
         loader = self._loader
         hasher = self._hasher
 
         # local variables, possibly faster
         no_fuzzy = self._args.fuzzy_disable
-        mode_combine = self._args.combinations or self._args.permutations
+        unique = self._args.combinations_unique and not self._args.permutations
         hash_fuzzy = 0
-        hash_default = hasher.get_hash_base()
 
         reversables = loader._reversables
         fuzzies = loader._fuzzies
 
+        for word in words:
+            if unique and word in path:
+                continue
+
+            subhash = hasher.get_hash_update(word, hash)
+            if suffix:
+                subhash = hasher.get_hash_update(suffix, subhash)
+            subhash = hasher.get_hash_final(subhash)
+
+            #----------------------------------------------------------
+
+            if no_fuzzy:
+                if subhash not in reversables:
+                    continue
+            else:
+                hash_fuzzy = subhash & 0xFFFFFF00
+                if hash_fuzzy not in fuzzies:
+                    continue
+
+            self._handle_match(tuple(path) + (word,), joiner, subhash, hash_fuzzy, format_key)
+
+        # progress info (per last level rather than per word)
+        self._progress_count += len(words)
+        if self._progress_count >= self._progress_top:
+            self._progress_top += self._PROGRESS_ADD
+            prefix = loader._formats[format_key][2]
+            self.show_progress_info(self._progress_count, prefix, tuple(path), suffix)
+
+
+    # hashes 'words' at current level with the hash so far, then goes to the next level (or tests results in the last)
+    def _reverse_level(self, levels, level, words, hash, path, length, joiner, suffix, format_key):
+        max_chars = self._args.max_chars
+
+        if level + 1 == len(levels):
+            # ignore words that would make names longer than max (only if needed, as copying words is slow)
+            if max_chars and length + self._levels_maxlen[level] > max_chars:
+                limit = max_chars - length
+                words = [word for word in words if len(word) <= limit]
+
+            self._reverse_last(words, hash, path, joiner, suffix, format_key)
+            return
+
+        hasher = self._hasher
+        unique = self._args.combinations_unique and not self._args.permutations
+
+        next_words = levels[level + 1]
+        for word in words:
+            if unique and word in path:
+                continue
+
+            sublength = length + len(word) + len(joiner)
+            if max_chars and sublength > max_chars:
+                continue
+
+            subhash = hasher.get_hash_update(word, hash)
+            subhash = hasher.get_hash_update(joiner, subhash)
+
+            path.append(word)
+            self._reverse_level(levels, level + 1, next_words, subhash, path, sublength, joiner, suffix, format_key)
+            path.pop()
+
+
+    # COMBINED WORDS
+    #
+    # Words are combined level by level: (prefix) + level1 + joiner + level2 + ... + levelN + (suffix)
+    # (single words are just 1 level). The hash state is passed down each level to avoid re-hashing,
+    # and the last level is tested in _reverse_common. Same order as old itertools.product/permutations.
+    def _reverse_levels(self, combinator):
+        hasher = self._hasher
+        hash_default = hasher.get_hash_base()
+
         joiner = combinator.get_joiner()
-        formats = combinator.get_formats()
+        levels = combinator.get_levels()
 
-        # info
-        progress_count = 0
-        progress_add = 20000000 #// len(formats)
-        progress_top = progress_add
+        # names can't start with non-hashable chars (like numbers in wwise), so without a prefix
+        # those first words are skipped (along all their combos)
+        first_words = levels[0]
+        first_words_hashable = [word for word in first_words if hasher.is_hashable(word[:1])]
 
-        for (format_key, _format, prefix, suffix, pre_hash) in formats:
-            #format, _, pre, suf, pre_hash = full_format #slightly slower?
-            combos = combinator.get_combos()
-            for word in combos:
-                # progress info, shouldn't affect performance too much and useful to see it's working
-                progress_count += 1
-                if progress_count == progress_top:
-                    progress_top += progress_add
-                    self.show_progress_info(progress_count, prefix, word, suffix)
+        # longest word per level, to only filter words with -mc when some may be too long
+        self._levels_maxlen = [max(map(len, words), default=0) for words in levels]
 
+        self._progress_count = 0
+        self._progress_top = self._PROGRESS_ADD
 
-                hash = hash_default
+        # last level loop
+        if hasher.is_wwise():
+            self._reverse_last = self._reverse_wwise
+        else:
+            self._reverse_last = self._reverse_common
 
-                if prefix:
-                    hash = pre_hash
+        for (format_key, _format, prefix, suffix, pre_hash) in combinator.get_formats():
+            # name length so far, to skip long names with -mc
+            length = len(prefix or b'') + len(suffix or b'')
 
-                if mode_combine:
-                    for i, subword in enumerate(word):
-                        if i > 0:
-                            hash = hasher.get_hash_update(joiner, hash)
-                        hash = hasher.get_hash_update(subword, hash)
-                else:
-                    hash = hasher.get_hash_update(word, hash)
-
-                if suffix:
-                    hash = hasher.get_hash_update(suffix, hash)
-
-                hash = hasher.get_hash_final(hash)
-
-                #----------------------------------------------------------
-
-                if no_fuzzy:
-                    if hash not in reversables:
-                        continue
-                else:
-                    hash_fuzzy = hash & 0xFFFFFF00
-                    if hash_fuzzy not in fuzzies:
-                        continue
-
-                self._handle_match(word, joiner, hash, hash_fuzzy, format_key)
+            if prefix:
+                self._reverse_level(levels, 0, first_words, pre_hash, [], length, joiner, suffix, format_key)
+            else:
+                self._reverse_level(levels, 0, first_words_hashable, hash_default, [], length, joiner, suffix, format_key)
 
     # handles a confirmed match
     # this doesn't happen often so there is no need to over-optimize
     # (it's faster to hash > match > check, than check > ... )
+    # 'word' is a tuple of words per level
     def _handle_match(self, word, joiner, hash, hash_fuzzy, format_key):
         args = self._args
         hasher = self._hasher
         loader = self._loader
 
         reversables = loader._reversables
-        mode_combine = args.combinations or args.permutations
         written = 0
 
         # match (regular or fuzzy)
@@ -1339,9 +1309,9 @@ class WordsReverser():
                     continue
                 name = self._get_original_case(format_key, word, joiner)
                 if valid_hash != hash: #TODO: recheck
-                    outword = self._get_outword(format_key, word, joiner, mode_combine)
+                    outword = self._get_outword(format_key, word, joiner)
                     name = hasher.unfuzzy_hashname(valid_hash, outword, name)
-                    if not name: #may happen in rare cases
+                    if not name: #may happen in rare cases or is hasher doesn't allow it
                         continue
 
                 done = self._write_match(valid_hash, name)
@@ -1377,14 +1347,11 @@ class WordsReverser():
 
         return True
 
-    def _get_outword(self, format_key, word, joiner, mode_combine):
+    def _get_outword(self, format_key, word, joiner):
         loader = self._loader
         _format_key, format, prefix, suffix, _pre_hash = loader._formats[format_key]
 
-        if mode_combine:
-            baseword = joiner.join(word)
-        else:
-            baseword = word
+        baseword = joiner.join(word)
 
         # doing "str % (str)" every time is ~40% slower
         if prefix and suffix:
@@ -1415,17 +1382,14 @@ class WordsReverser():
                 word_og.append(subword_og)
             return format % (joiner.join(word_og))
 
-        elif  args.combinations:
+        else:
+            # combinations or single words
             #joiner = b'' #with joiners part of word
             word_og = []
             for subword in word:
                 subword_og = loader._words.get(subword, subword)
                 word_og.append(subword_og)
             return format % (joiner.join(word_og))
-
-        else:
-            word_og = loader._words[word]
-            return format % (word_og)
 
     def show_progress_info(self, progress_count, prefix, word, suffix):
         pct = progress_count / self._totals * 100
@@ -1491,7 +1455,7 @@ class Hasher(object):
     # ---------------
     # hash processing
 
-    # Wwise hashing is inline'd for speed
+    # Wwise hashing is inline'd for speed (see _reverse_wwise)
     def is_wwise(self):
         return False
 
@@ -1507,7 +1471,7 @@ class Hasher(object):
     def get_hash_update(self, namebytes, hash):
         return 0
 
-    # finalize hash after all calls (for hashes with a final mix step)
+    # finalize hash after all get_hash_update calls (for hashes with a final mix step)
     def get_hash_final(self, hash):
         return hash
 
@@ -1580,7 +1544,7 @@ class WwiseHasher(Hasher):
 class WwiseExHasher(WwiseHasher):
     _SPLITTER_LINE = re.compile(b'[^A-Za-z0-9_ ()-]')
     _SPLITTER_WORD = re.compile(b'[_ ]')
-    _HASHABLE_CHECKER = re.compile(b"^[a-z_0-9][a-z0-9_() -]*$")
+    _HASHABLE_CHECKER = re.compile(rb"^[a-z_0-9][a-z0-9_()\- ]*$")
 
 
 class IntiCreatesHasher(Hasher):
@@ -1695,8 +1659,9 @@ class RageHasher(Hasher):
         return False
 
 
-# same, but .awc internal names use the lower 29 bits only (supposedly)
+# same, but .awc internal names use the lower 29 bits only
 class RageAwcHasher(RageHasher):
+
     def get_hash_final(self, hash):
         return super().get_hash_final(hash) & 0x1FFFFFFF
 
@@ -1726,7 +1691,6 @@ class WordsDefaults():
 
 def main(args):
     HasherClass = WordsDefaults.HASH_TYPES.get(args.type.lower())
-
     hasher = HasherClass()
     if not hasher.allow_fuzzy():
         args.fuzzy_disable = True
