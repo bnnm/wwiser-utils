@@ -14656,3 +14656,23 @@ wp0104_MOV_Molotov_Cocktail_Throw_M
 231424943   : Stop_2111_idle_loop
 
 #2839674569  : core_GUI_TargetPoint_Blink
+
+178504239   : core_BTL_ComboSignLegion_Lv01
+178504236   : core_BTL_ComboSignLegion_Lv02
+178504237   : core_BTL_ComboSignLegion_Lv03
+178504234   : core_BTL_ComboSignLegion_Lv04
+178504235   : core_BTL_ComboSignLegion_Lv05
+178504232   : core_BTL_ComboSignLegion_Lv06
+178504233   : core_BTL_ComboSignLegion_Lv07
+178504230   : core_BTL_ComboSignLegion_Lv08
+178504231   : core_BTL_ComboSignLegion_Lv09
+2728893763  : core_BTL_ComboSuccess_Lv01
+2728893760  : core_BTL_ComboSuccess_Lv02
+2728893761  : core_BTL_ComboSuccess_Lv03
+2728893766  : core_BTL_ComboSuccess_Lv04
+2728893767  : core_BTL_ComboSuccess_Lv05
+2728893764  : core_BTL_ComboSuccess_Lv06
+2728893765  : core_BTL_ComboSuccess_Lv07
+2728893770  : core_BTL_ComboSuccess_Lv08
+2728893771  : core_BTL_ComboSuccess_Lv09
+3161184949  : r300_ENV_RDM_ThunderFlash

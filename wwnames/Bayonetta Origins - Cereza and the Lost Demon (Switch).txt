@@ -11874,3 +11874,6 @@ vo_Mid_Duck
 3239400926  : BGM_core_UI_Costume_duck_in_4
 3239400927  : BGM_core_UI_Costume_duck_in_5
 
+2444569053  : em0100_Atk_ClawAttack
+533478345   : em0100_voe_Atk_Lang04
+811303202   : pl1001_Atk_ClawUpper

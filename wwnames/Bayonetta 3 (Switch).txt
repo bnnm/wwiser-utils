@@ -1814,7 +1814,7 @@ BGM_st_desert1_Volume
 BGM_st_malphas_tower1_Volume
 SE_core_Azimuth
 SE_core_elevation
-# 1009038204
+SE_GramophoneAzimuth
 # 3849960781
 
 ### VARIABLE NAMES (BGM.bnk)
@@ -2362,7 +2362,6 @@ BGM_Verse_bt_beta_jeanne
 BGM_Verse_bt_beta_rosa
 BGM_Verse_bt_bigboss
 BGM_Verse_bt_darkeve
-BGM_Verse_bt_fathier
 BGM_Verse_bt_free
 BGM_Verse_bt_kraken1
 BGM_Verse_bt_midboss_bayo1
@@ -2448,6 +2447,7 @@ light_off
 light_on
 st_shinbaal_play
 st_shinbaal_stop
+# 3595600420
 # 30665504
 # 127834904
 # 129700829
@@ -2722,7 +2722,7 @@ BGM_st_desert1_Volume
 BGM_st_malphas_tower1_Volume
 SE_core_Azimuth
 SE_core_elevation
-# 1009038204
+SE_GramophoneAzimuth
 
 ### VARIABLE NAMES (BGM_us.bnk)
 BGM_area_marphas_tower_1
@@ -3007,6 +3007,7 @@ BGM_RMS_Recording_NG_Music
 BGM_st_desert1_Volume
 BGM_st_malphas_tower1_Volume
 em30a0_CurveAngle
+SE_ba_bikeSpeed
 SE_ba_cannon
 SE_ba_Collision
 SE_ba_elevation
@@ -3029,6 +3030,7 @@ SE_em3010_RollingPow
 SE_em3071_Speed
 SE_em3100_DowsingSonar
 SE_GameMode
+SE_GramophoneAzimuth
 SE_GramophoneDistance
 SE_ListenerPreset
 SE_ListenerPresetFadeTime
@@ -3071,9 +3073,7 @@ Volume_Voice
 # 587992615
 # 842231238
 # 925719049
-# 1009038204
 # 1361707482
-# 1545198366
 # 1562902318
 # 1633485575
 # 2379870899
@@ -3132,20 +3132,29 @@ em301f_Footstep
 SE_AreaCtrl00
 SE_ba_Collision_Car
 SE_ba_spin
+SE_Core_BattleMode
 SE_core_BldgBreakCount
 SE_core_DemonSlaveState
 SE_core_EnemyMaterialType
+SE_Core_EventMode
 se_core_FinishSlow
 SE_Core_FireExtinguishing
 SE_core_FloorCollisionType
 SE_Core_GalleryMode
 SE_Core_JukeBox
+se_core_MasqueradeSlow
 SE_Core_Mute
 SE_core_ROT
+SE_Core_shootingMode
+SE_Core_shopMode
 SE_Core_TitleCall
 SE_Core_UI_ActionBt
+SE_Core_VerseFinish
+SE_Core_VerseMode
+SE_Core_VerseState
 SE_core_WitchTimeslow
 SE_core_WitchTimeSlow_Demons
+SE_core_WOLFTimeslow
 SE_em3000_onBoat
 SE_em3000_onWater
 SE_em3010_RollingPow
@@ -3166,17 +3175,8 @@ SE_zafff_ThunderRain
 # 2595839104
 # 1442027631
 # 3843964539
-# 1344382391
-# 3506651045
-# 161170129
 # 3743606424
-# 3188848326
-# 477210857
 # 2010320937
-# 4222228434
-# 3888838402
-# 2681949582
-# 1885894520
 # 2171841977
 # 1149918946
 # 3979897786
@@ -3203,12 +3203,12 @@ SE01_InBattle
 SE01_LightOn
 SE01_Look
 SE01_On
+SE01_TimeControlOn
 SE01_Witchtime
 # 2235435211
 # 1653127645
 # 2732505639
 # 1132379175
-# 3854887468
 # 1610472273
 
 ### EVENT NAMES (ba1010.bnk)
@@ -3272,7 +3272,7 @@ SE_core_elevation
 
 ### VALUE NAMES (ba1150.bnk)
 SE01_LightOn
-# 3077340023
+SE01_TimeStopOn
 # 1610472273
 # 1950965222
 # 1132379175
@@ -3395,7 +3395,7 @@ SE_core_elevation
 
 ### VALUE NAMES (ba1801.bnk)
 SE01_LightOn
-# 3077340023
+SE01_TimeStopOn
 # 1610472273
 # 1950965222
 # 1132379175
@@ -3559,7 +3559,7 @@ SE_RoomSide
 
 ### VALUE NAMES (ba2007.bnk)
 SE01_LightOn
-# 3077340023
+SE01_TimeStopOn
 # 1610472273
 # 1950965222
 # 1132379175
@@ -3673,7 +3673,7 @@ SE_core_elevation
 
 ### VALUE NAMES (ba2012.bnk)
 SE01_LightOn
-# 3077340023
+SE01_TimeStopOn
 # 1610472273
 # 1950965222
 # 1132379175
@@ -3926,7 +3926,7 @@ ba9002_Mov_DoorOpen
 
 ### EVENT NAMES (ba9008.bnk)
 ba9008_Mov_DuctIn
-# 2057973059
+ba9008_Mov_DuctOut
 
 ### EVENT NAMES (ba9010.bnk)
 ba9010_Mov_BulkHead
@@ -5389,6 +5389,8 @@ core_Mov_BarrierBreak
 core_Mov_BarrierWall
 core_Mov_BaseWindNoiseLp_City
 core_Mov_BaseWindNoiseLp_Tunnel
+core_Mov_cartridgeL
+core_Mov_cartridgeM
 core_Mov_cartridges
 core_Mov_ComboSummonsLight
 core_Mov_DemonFemale
@@ -5416,6 +5418,7 @@ core_Mov_HomuAppearFin
 core_Mov_HomuAppearLp
 core_Mov_HomuBarAppear
 core_Mov_HomunculusBibble
+core_Mov_HomuTelegraph
 core_Mov_ItemAppear
 core_Mov_LockOn
 core_Mov_MasqueradeIn
@@ -5585,6 +5588,7 @@ core_UI_SkillOpen
 core_UI_SkillShortCut_Select
 core_UI_SkillShortCutIn
 core_UI_SkilPageChange
+core_UI_SP_CounterAppear
 core_UI_SP_CounterLp
 core_UI_StageEyeCatchA
 core_UI_StageEyeCatchA_Gin
@@ -5993,6 +5997,8 @@ SE_Init_pc60
 SE_Init_pc80
 SE_Load_In
 SE_Load_Out
+SE_PhaseEventIn
+SE_PhaseEventOut
 SE_SetListener00_Default
 SE_SetListener01_DemonSlave
 SE_SetListener02_Event
@@ -6072,7 +6078,6 @@ wp3100_Atk_GroundScratch
 # 703664160
 # 727120361
 # 728918146
-# 748651022
 # 762701399
 # 772168564
 # 787153084
@@ -6110,11 +6115,9 @@ wp3100_Atk_GroundScratch
 # 1434231697
 # 1474251561
 # 1474932476
-# 1479071633
 # 1499118096
 # 1535735273
 # 1537500502
-# 1543701027
 # 1556665415
 # 1614515858
 # 1619822129
@@ -6174,8 +6177,6 @@ wp3100_Atk_GroundScratch
 # 2750728567
 # 2766032123
 # 2767575905
-# 2774284866
-# 2774284867
 # 2879745076
 # 2884913367
 # 2913470523
@@ -6231,7 +6232,6 @@ wp3100_Atk_GroundScratch
 # 4095488454
 # 4130069373
 # 4133210948
-# 4163724409
 # 4183512064
 # 4197787533
 # 4197905695
@@ -6273,8 +6273,10 @@ SE_z4fff_WarAmb_Subtract
 em301f_Footstep
 SE_AreaCtrl00
 SE_ba_Collision_Car
+SE_Core_BattleMode
 SE_core_DemonSlaveState
 SE_core_EnemyMaterialType
+SE_Core_EventMode
 se_core_FinishSlow
 SE_Core_FireExtinguishing
 SE_core_FloorCollisionType
@@ -6282,9 +6284,15 @@ SE_Core_GalleryMode
 SE_Core_JukeBox
 SE_Core_Mute
 SE_core_ROT
+SE_Core_shootingMode
+SE_Core_shopMode
 SE_Core_TitleCall
 SE_Core_UI_ActionBt
+SE_Core_VerseFinish
+SE_Core_VerseMode
+SE_Core_VerseState
 SE_core_WitchTimeslow
+SE_core_WOLFTimeslow
 SE_em3000_onBoat
 SE_em3000_onWater
 SE_p360_Appear_Vanish
@@ -6300,17 +6308,9 @@ SE_z8ffe_Hazama_States
 SE_zafff_AbyssRain
 SE_zafff_ThunderRain
 # 2010320937
-# 3188848326
-# 2681949582
 # 3743606424
 # 1291747938
 # 2595839104
-# 477210857
-# 3506651045
-# 1885894520
-# 3888838402
-# 1344382391
-# 4222228434
 # 1173559681
 # 1442027631
 # 745837934
@@ -6507,6 +6507,7 @@ em0020_Atk_ElecDownClawSwish
 em0020_Atk_ElecImpact
 em0020_Atk_ElecRush
 em0020_Atk_ElecUpper
+em0020_Mov_ElecDiveLand
 em0020_Mov_ElecDiveOut
 em0020_Mov_ElecDiveRoll
 em0020_Mov_ElecUpperLand
@@ -6545,7 +6546,6 @@ em002f_voe_Upper
 # 680083587
 # 2216860752
 # 3437511669
-# 4192047655
 
 ### SFX NAMES (em002f.bnk)
 SE_PG_Simple3D
@@ -6558,6 +6558,7 @@ SE_core_elevation
 em0031_Atk_HammerSwing
 em0031_Atk_RodeoImp
 em0031_Atk_ShieldNip
+em0031_Atk_ShieldNipWsh
 em0031_Atk_ShieldThrust
 em0031_Atk_SledgehammerImp
 em0031_Atk_SledgeHammerPow
@@ -6587,7 +6588,6 @@ em0031_voe_Atk_Threat
 em0031_voe_Dmg_Death
 em0031_voe_Dmg_L
 em0031_voe_Dmg_S
-# 2007503189
 
 ### SFX NAMES (em0031.bnk)
 # 536846363
@@ -6634,6 +6634,8 @@ em0030_Atk_ChargeLp
 em0030_Atk_ChargeLp_EA
 em0030_Atk_ChargeStingStab
 em0030_Atk_ChargeStingStab_EA
+em0030_Atk_RodeoWsh
+em0030_Atk_RodeoWsh_EA
 em0030_Atk_RushStabTelegraph
 em0030_Atk_RushStabTelegraph_EA
 em0030_Atk_RushStabWsh
@@ -6659,14 +6661,18 @@ em0030_Mov_FilledImp
 em0030_Mov_FilledImp_EA
 em0030_Mov_FilledReturnImp
 em0030_Mov_FilledReturnImp_EA
+em0030_Mov_FootArmor_EA
 em0030_Mov_FootFlying
 em0030_Mov_FootFlying_EA
+em0030_Mov_FootFlyingArmor_EA
 em0030_Mov_FootRun
 em0030_Mov_FootRun_EA
 em0030_Mov_FootWalk
 em0030_Mov_FootWalk_EA
 em0030_Mov_Guard
 em0030_Mov_Guard_EA
+em0030_Mov_GuardStandbyImp
+em0030_Mov_GuardStandbyImp_EA
 em0030_Mov_GuardStandbyWsh
 em0030_Mov_GuardStandbyWsh_EA
 em0030_Mov_HighJumpFall
@@ -6713,16 +6719,10 @@ em3010_voe_Dmg_Light_Dmg_Burning
 em3010_voe_Dmg_Light_Dmg_Burning_EA
 stop_em0030_Atk_ChargeLp
 # 878484373
-# 893930867
 # 1097419118
-# 1160290872
 # 1260024874
-# 1463359583
 # 2032391453
-# 2422749937
 # 2887161433
-# 2909166692
-# 3402438738
 # 3541179542
 # 4121982109
 
@@ -6750,6 +6750,7 @@ em0050_Act_SwordReturn
 em0050_Act_ThrowSwordWsh
 em0050_Atk_AntiAirWsh
 em0050_Atk_FaceHit
+em0050_Atk_GrabTossImpact
 em0050_Atk_GroundShaverEnd
 em0050_Atk_GroundShaverLp
 em0050_Atk_GroundSweepRock
@@ -6823,7 +6824,6 @@ em0050_voe_DmgWallStaggerRetrun
 # 1024461714
 # 1052246013
 # 1317544195
-# 1697121867
 # 2020030904
 # 3543663725
 
@@ -6842,6 +6842,7 @@ em0070_Atk_TailWsh
 em0070_Dmg_BlowOffFallA
 em0070_Dmg_BlowOffFallb
 em0070_Dmg_BlowOffFallC
+em0070_Mov_DarkAppear
 em0070_Mov_DarkDisappear
 em0070_Mov_DarkPortal
 em0070_Mov_Footstep_Run
@@ -6864,7 +6865,6 @@ em0070_voe_Death
 em0070_voe_DmgStrong
 em0070_voe_DmgWeak
 # 457164443
-# 514260843
 # 1109017984
 # 3044515813
 
@@ -7387,6 +7387,7 @@ SE_core_elevation
 em2020_Atk_FastUpperImpact
 em2020_Atk_FastUpperWsh
 em2020_Atk_RoarImpact
+em2020_Atk_RoarSonicBoom
 em2020_Atk_StompImpact
 em2020_Atk_StompWsh
 em2020_Atk_UpperImpact
@@ -7422,7 +7423,6 @@ Stop_em2020_Mov_RushWshLp
 Stop_em2020_Mov_Slideing
 # 2888252
 # 1984111319
-# 2036731308
 # 3128469842
 
 ### SFX NAMES (em202f.bnk)
@@ -7552,10 +7552,10 @@ em2055_Atk_IronBallRolling_D
 em2055_Atk_IronBallSwing
 em2055_Mov_HammerArmWsh
 em2055_Mov_IronBallCatch
+em2055_Mov_IronBallHit
 em2055_Mov_IronBallImpact
 em2055_Mov_IronBallRelease
 em2055_Mov_IronBallRet
-# 3987135969
 
 ### SFX NAMES (em2055.bnk)
 SE_PG_Simple3D
@@ -7785,7 +7785,7 @@ SE_core_Azimuth
 SE_core_elevation
 
 ### VARIABLE NAMES (em2080.bnk)
-# 3188848326
+SE_Core_shootingMode
 
 ### VALUE NAMES (em2080.bnk)
 SE01_4st
@@ -8009,11 +8009,11 @@ SE_core_WitchTimeslow
 ### VALUE NAMES (em20c0.bnk)
 SE00_Normal
 SE01_LightOn
-# 3077340023
+SE01_TimeControlOn
+SE01_TimeStopOn
 # 1610472273
 # 1132379175
 # 1950965222
-# 3854887468
 # 2732505639
 
 ### EVENT NAMES (em20d1.bnk)
@@ -8083,10 +8083,13 @@ em2100_Atk_SpHandSlide_EA
 em2100_Atk_SpHandSlide_RT
 em2100_Atk_SpHandStomp_EA
 em2100_Atk_SpHandStomp_RT
+em2100_Atk_SpLaserExplosion_EA
 em2100_Atk_SpLiftHandStomp_EA
 em2100_Atk_SpLiftHandStomp_RT
 em2100_Atk_SpLiftPunch_EA
 em2100_Atk_SpLiftPunch_RT
+em2100_Atk_SpLiftStomp_EA
+em2100_Atk_SpLiftStomp_RT
 em2100_Atk_StompDownWsh
 em2100_Atk_StompDownWsh_RT
 em2100_Atk_StompImpact
@@ -8213,15 +8216,12 @@ Stop_em2100_Atk_LaserPass_EA
 Stop_em2100_Atk_LaserPass_Hazama
 Stop_em2100_Atk_LightLaserFiring
 Stop_em2100_Atk_LightLaserPass
-# 414724038
 # 589834180
 # 700654118
 # 1029728666
 # 2782571091
 # 2967124983
-# 3536276472
 # 3693260542
-# 3787940680
 # 4260186869
 
 ### SFX NAMES (em2100.bnk)
@@ -8453,6 +8453,7 @@ em2400_Atk_BiteImpact
 em2400_Atk_BodyPress
 em2400_Atk_ChargeLineLp
 em2400_Atk_ElecCharge
+em2400_Atk_ElecExp
 em2400_Atk_ElecShotFiring
 em2400_Atk_GatorArmStabWsh
 em2400_Atk_GatorArmVoe
@@ -8480,7 +8481,6 @@ em2400_voe_Thunder
 Stop_em2400_Atk_BarrierSpellLp
 Stop_em2400_Atk_ChargeLineLp
 # 1540739381
-# 1730559523
 
 ### SFX NAMES (em2400.bnk)
 SE_PG_Simple3D
@@ -8491,6 +8491,7 @@ SE_core_elevation
 
 ### EVENT NAMES (em2401.bnk)
 em2401_Atk_StormCharge
+em2401_Atk_StormExp
 em2401_Atk_StormFiringLp
 em2401_Atk_StormPillarLp
 em2401_Atk_StormShotFiring
@@ -8498,7 +8499,6 @@ em2401_Atk_VacuumStorm
 em2401_Mov_VacuumStorm
 Stop_em2401_Atk_StormFiringLp
 Stop_em2401_Atk_StormPillarLp
-# 4089249546
 
 ### SFX NAMES (em2401.bnk)
 SE_PG_Simple3D
@@ -8522,6 +8522,7 @@ em2500_Atk_FireImpact
 em2500_Atk_FirePass
 em2500_Atk_JawThumpCharge
 em2500_Atk_JawThumpImpact
+em2500_Atk_LaserFiringEnd
 em2500_Atk_LaserFring
 em2500_Atk_LungeImpact
 em2500_Atk_LungeWsh
@@ -8543,7 +8544,6 @@ em2500_Voe_HeavyAtk
 em2500_Voe_LightAtk
 Stop_em2500_Atk_BigLaserFiring
 Stop_em2500_Atk_LaserFiring
-# 843687253
 
 ### RTPC/GAME-VARIABLE NAMES (em2500.bnk)
 SE_Doppler
@@ -8622,6 +8622,7 @@ em2620_Atk_LanceFiring
 em2620_Atk_LanceStick
 em2620_Atk_LoockonLaserCharge
 em2620_Atk_LookonLaserFiring
+em2620_Atk_LookonLaserLand
 em2620_Atk_PowerBallFiring
 em2620_Atk_PowerBallLand
 em2620_Atk_ShockWaveCharge
@@ -8654,7 +8655,6 @@ Stop_em2620_Atk_BlackHoleVacuumLp
 Stop_em2620_Atk_VanishLp
 Stop_em2620_Mov_FlyLp
 # 814474082
-# 3365143403
 
 ### EVENT NAMES (em2800.bnk)
 em2800_Atk_FallLaserCharge
@@ -8761,10 +8761,13 @@ em3000_Atk_DarkLaserCharge
 em3000_Atk_DarkLaserCharge_RT
 em3000_Atk_DarkLaserFiringLp
 em3000_Atk_DarkLaserFiringLp_RT
+em3000_Atk_DarkLaserHit
+em3000_Atk_DarkLaserHit_RT
 em3000_Atk_DiffuseLaserCharge
 em3000_Atk_DiffuseLaserCharge_RT
 em3000_Atk_DiffuseLaserFiringLp
 em3000_Atk_DiffuseLaserFiringLp_RT
+em3000_Atk_DiffuseLaserHitLp
 em3000_Atk_FireBallCharge
 em3000_Atk_FireBallCharge_RT
 em3000_Atk_FireBallExp
@@ -8793,6 +8796,8 @@ em3000_Atk_TornadeDeathImpact
 em3000_Atk_TornadeDeathImpact_RT
 em3000_Atk_TornadeEnd
 em3000_Atk_TornadeEnd_RT
+em3000_Atk_TripleBombCharge
+em3000_Atk_TripleBombCharge_RT
 em3000_Atk_TripleBombEnergy
 em3000_Atk_TripleBombEnergy_RT
 em3000_Atk_TripleBombExp
@@ -8858,25 +8863,20 @@ em3000_voe_Mov_Turn
 em3000_voe_Mov_Turn_RT
 em3000_Wsh_Bite
 em3000_Wsh_Bite_RT
+em3000_Wsh_BiteRTing_RT
 em3000_Wsh_BiteSwing
 em3000_Wsh_ClawRTing_RT
 em3000_Wsh_ClawSwing
+em3000_Wsh_TailRTing_RT
 em3000_Wsh_TailSwing
 Stop_em3000_Atk_DarkLaserFiringLp
 Stop_em3000_Atk_DiffuseLaserFiringLp
+Stop_em3000_Atk_DiffuseLaserHitLp
 Stop_em3000_Atk_FireBreath
-# 151670632
-# 342000409
-# 612009012
 # 865678312
 # 1197313480
-# 2406466305
-# 2486216037
-# 2904313694
 # 3020619055
-# 3160157921
 # 4157522618
-# 4208277983
 
 ### SFX NAMES (em300f.bnk)
 SE_PG_Simple3D
@@ -8979,7 +8979,9 @@ SE_core_elevation
 ### EVENT NAMES (em301f.bnk)
 em3010_Atk_BodyFiring
 em3010_Atk_CaveClawImpact
+em3010_Atk_CaveClawPre
 em3010_Atk_ClawDoubleImpact
+em3010_Atk_ClawSingleImpact
 em3010_Atk_ClawSlashNormal
 em3010_Atk_ClawSlashTurn
 em3010_Atk_ClawUpper
@@ -9004,6 +9006,7 @@ em3010_Mov_BodyIgniteLp_SW
 em3010_Mov_BodyRollingLp
 em3010_Mov_BodyRollWsh
 em3010_Mov_CaveIn
+em3010_Mov_CaveOut
 em3010_Mov_ChildBreed
 em3010_Mov_FireballPassLoop
 em3010_Mov_Footstep
@@ -9038,11 +9041,8 @@ Stop_em3010_Mov_BodyIgniteLp_SW
 Stop_em3010_Mov_BodyRollingLp
 Stop_em3010_Mov_FireballPassLoop
 # 80768617
-# 319493986
-# 375393750
 # 1511433645
 # 1588764542
-# 1964529906
 # 2133166916
 # 2183774368
 # 2714464579
@@ -9263,6 +9263,7 @@ em3040_Mov_Move
 em3040_Mov_NimbusExhale
 em3040_Mov_TadpoleAppear
 em3040_Mov_TongueDownSwing
+em3040_Mov_TongueHit
 em3040_Mov_TongueMove
 em3040_Mov_TongueWsh
 em3040_Mov_UpperTongueWshA
@@ -9279,7 +9280,6 @@ Stop_em3040_Mov_LandSquashed
 # 1790615041
 # 1790615042
 # 2302289335
-# 2388209063
 # 3878046398
 # 4147870204
 
@@ -9435,6 +9435,7 @@ em1020_Mov_FootStep_L
 em1020_Mov_FootStep_R
 em1020_Mov_GattlingStance
 em1020_Mov_GattlingStanceEnd
+em1020_Mov_JetEnd
 em1020_Mov_JetLoop_TurnScrape
 em1020_Mov_JetStart
 em1020_Mov_Jump
@@ -9466,6 +9467,7 @@ em3071_Mov_FootStep_L
 em3071_Mov_FootStep_R
 em3071_Mov_GattlingStance
 em3071_Mov_GattlingStanceEnd
+em3071_Mov_JetEnd
 em3071_Mov_JetLoop_TurnScrape
 em3071_Mov_JetStart
 em3071_Mov_Jump
@@ -9485,10 +9487,8 @@ stop_em1020_Mov_DashLoop
 stop_em1020_Mov_FlyLoop
 Stop_em3071_Mov_DashLoop
 Stop_em3071_Mov_FlyLoop
-# 904602660
 # 1715587054
 # 3063939750
-# 3950298700
 
 ### SFX NAMES (em307e.bnk)
 SE_PG_Simple3D
@@ -9586,6 +9586,7 @@ em3080_Atk_InkLand
 em3080_Atk_InkLaserEnd
 em3080_Atk_InkLaserFiring
 em3080_Atk_InkLaserLand
+em3080_Atk_InkLaserstart
 em3080_Atk_PredationBite
 em3080_Atk_Spit
 em3080_Atk_WhipDownWsh
@@ -9631,6 +9632,7 @@ em308a_Atk_InkLand
 em308a_Atk_InkLaserEnd
 em308a_Atk_InkLaserFiring
 em308a_Atk_InkLaserLand
+em308a_Atk_InkLaserstart
 em308a_Atk_LegStab
 em308a_Atk_PredationBite
 em308a_Atk_Spit
@@ -9673,8 +9675,6 @@ Stop_em3080_Atk_InkLaserLand
 Stop_em308a_Atk_InkLaserFiring
 Stop_em308a_Atk_InkLaserFiringEnd
 Stop_em308a_Atk_InkLaserLand
-# 3557134
-# 102074787
 # 260038996
 # 281427952
 # 2003558583
@@ -9690,6 +9690,7 @@ SE_core_elevation
 
 ### EVENT NAMES (em3092.bnk)
 em3092_Atk_BubbleFiringBreath
+em3092_Atk_BubbleFiringSingle
 em3092_Atk_BubbleSplash
 em3092_Atk_HoldoffImpact
 em3092_Dmg_Stagger
@@ -9701,7 +9702,6 @@ em3092_Mov_HoldoffAct
 em3092_Mov_LegSwing
 em3092_Mov_RiseRet
 Stop_em3092_Atk_BubbleFiringBreath
-# 1975147012
 # 2288115127
 
 ### EVENT NAMES (em309f.bnk)
@@ -9798,6 +9798,7 @@ em0072_Atk_TailWsh
 em0072_Dmg_BlowOffFallA
 em0072_Dmg_BlowOffFallb
 em0072_Dmg_BlowOffFallC
+em0072_Mov_DarkAppear
 em0072_Mov_DarkDisappear
 em0072_Mov_DarkPortal
 em0072_Mov_Footstep_Run
@@ -9853,6 +9854,7 @@ wp0150_Atk_SickleShakeOffWsh
 wp0150_Atk_SickleWhooshStrong
 wp0150_Atk_SickleWshA
 wp0150_Atk_SickleWshB
+wp0151_Atk_SwordBodyHit
 wp0151_Atk_SwordGroundHit
 wp0151_Atk_SwordWhoosh
 wp0151_Atk_SwordWhooshStrong
@@ -9863,8 +9865,6 @@ wp0152_Atk_ShotgunShot
 wp0152_Atk_ShotgunSpin
 wp0152_Atk_ShotgunSwing
 # 910280186
-# 1079039657
-# 1146668773
 # 2138315511
 # 3629903217
 
@@ -10077,10 +10077,12 @@ SE_core_elevation
 
 ### EVENT NAMES (eme002.bnk)
 eme002_Atk_CatchImpactSTG
+eme002_Atk_ReleaseImpactSTG
 eme002_Atk_StrikeImpactSTG
 eme002_Atk_SwingDig
 eme002_Atk_ThumpImpactSTG
 eme002_Atk_ThumpWshSTG
+eme002_Dmg_DebrisBreak
 eme002_Dmg_RockBreak
 eme002_Dmg_TowerBreak
 eme002_Dmg_TrainBreak
@@ -10095,17 +10097,15 @@ eme002_Mov_SkinRetSTG
 eme002_Mov_SkinSTG
 eme002_Mov_TrainCatchSTG
 eme002_Mov_WallHoldSTG
+eme002_voe_ChargeSTG
+eme002_voe_HeavyAtkSTG
+eme002_voe_HeavyDmgSTG
+eme002_voe_HighJumpSTG
 eme002_voe_LightDmgSTG
 eme002_voe_ThumpSTG
 Stop_eme002_Mov_PushBuildLp
-# 239478816
 # 1049626062
-# 1578130880
-# 1633962919
-# 1677052340
 # 2572664859
-# 3334555125
-# 3702381979
 
 ### SFX NAMES (eme002.bnk)
 SE_PG_Simple3D
@@ -10247,11 +10247,11 @@ SE_core_elevation
 et0026_Atk_TombstoneLand
 et0026_Atk_TombstoneLandNull
 et0026_Mov_DevilsHand
+et0026_Mov_TombstoneBreak
 et0026_Mov_TombstoneFall
 Set_et0026_Sw_16t
 Set_et0026_Sw_Normal
 Set_et0026_Sw_Small
-# 6668154
 
 ### SFX NAMES (et0026.bnk)
 SE_PG_Simple3D
@@ -10380,14 +10380,14 @@ et0034_Atk_ViseFinCrash
 et0034_Mov_HandleKick
 et0034_Mov_ViseApeear
 et0034_Mov_ViseApeearQuake
+et0034_Mov_ViseBreak
 et0034_Mov_ViseGear1st
+et0034_Mov_ViseGear2nd
 et0034_Mov_ViseGearFin
 et0034_Mov_ViseGearFinRoll
 et0034_Mov_ViseGearMove
 et0034_Mov_ViseGearRetCreak
 # 1851922376
-# 2575075945
-# 4193813167
 
 ### EVENT NAMES (et0065.bnk)
 et0065_Atk_FinishImpact
@@ -10497,7 +10497,7 @@ SE_core_Azimuth
 SE_core_elevation
 
 ### VARIABLE NAMES (et0110.bnk)
-# 2681949582
+SE_Core_VerseState
 
 ### VALUE NAMES (et0110.bnk)
 SE01_In
@@ -10519,7 +10519,7 @@ SE_core_Azimuth
 SE_core_elevation
 
 ### VARIABLE NAMES (et0111.bnk)
-# 2681949582
+SE_Core_VerseState
 
 ### VALUE NAMES (et0111.bnk)
 SE01_In
@@ -10537,7 +10537,7 @@ SE_core_Azimuth
 SE_core_elevation
 
 ### VARIABLE NAMES (et0112.bnk)
-# 2681949582
+SE_Core_VerseState
 
 ### VALUE NAMES (et0112.bnk)
 SE01_In
@@ -11451,6 +11451,7 @@ pl1020_Atk_ClawTwistWsh
 pl1020_Atk_SlashFiring
 pl1020_Atk_SpBigStorm
 pl1020_Atk_StompImpact
+pl1020_Atk_StormFiring
 pl1020_Mov_FlyLp
 pl1020_Mov_Jump
 pl1020_Mov_Morph
@@ -11473,7 +11474,6 @@ wp1020_Mov_HandFanOp
 wp1020_Mov_SpHandFanOp
 # 578718275
 # 2174819070
-# 3063971864
 
 ### SFX NAMES (pl102f.bnk)
 SE_PG_Simple3D
@@ -11511,12 +11511,12 @@ wp1030_Mov_FinishWhoosh
 wp1030_Mov_GroundHit
 wp1030_Mov_LongSpin
 wp1030_Mov_LongSpinFinish
+wp1030_Mov_MaxGroundHit
 wp1030_Mov_MaxSwing
 wp1030_Mov_ShortWhip
 wp1030_Mov_Spin
 wp1030_Mov_Swing
 wp1030_Mov_ThrowSwing
-# 884493490
 # 2174346011
 
 ### SFX NAMES (pl103f.bnk)
@@ -11668,6 +11668,7 @@ wp105a_Mov_LargeBatFlyLp
 wp105a_Mov_MagicSmokeL
 wp105a_Mov_MagicSmokeS
 wp105a_Mov_PlumpHatLp
+wp105a_Mov_PlumpHatstart
 wp105a_Mov_PreMagicSmokeL
 wp105a_Mov_StickLightWsh
 wp105a_Mov_StickRoll
@@ -11676,7 +11677,6 @@ wp105a_Mov_WarpIn
 wp105a_Mov_WarpOut
 # 630786813
 # 1249091703
-# 1937125132
 # 1943231550
 # 2799099844
 
@@ -11745,6 +11745,7 @@ wp1050_Mov_LargeBatFlyLp
 wp1050_Mov_MagicSmokeL
 wp1050_Mov_MagicSmokeS
 wp1050_Mov_PlumpHatLp
+wp1050_Mov_PlumpHatstart
 wp1050_Mov_PreMagicSmokeL
 wp1050_Mov_StickLightWsh
 wp1050_Mov_StickRoll
@@ -11753,7 +11754,6 @@ wp1050_Mov_WarpIn
 wp1050_Mov_WarpOut
 # 1019939802
 # 1103915814
-# 2009592933
 # 3428413061
 
 ### SFX NAMES (pl105f.bnk)
@@ -11788,6 +11788,7 @@ Stop_wp1060_Atk_LaserBlade
 wp1060_Atk_IceBreathEnd
 wp1060_Atk_IceBreathFire
 wp1060_Atk_IceBreathLp
+wp1060_Atk_IceBulletBreak
 wp1060_Atk_IceBulletFiring
 wp1060_Atk_IceWsh
 wp1060_Atk_LaserBlade
@@ -11795,7 +11796,6 @@ wp1060_Atk_LaserBladeEnd
 wp1060_Mov_ArmCatch
 wp1060_Mov_ArmFly
 wp1060_Mov_ArmFlyRet
-# 114241255
 # 211728207
 # 2367324490
 
@@ -11995,6 +11995,7 @@ wp1080_Mov_AnchorShoulder
 wp1080_Mov_AnchorSlowSwing
 wp1080_Mov_AnchorSwing
 wp1080_Mov_AnchorSwingTwin
+wp1080_Mov_ChainMove
 wp1080_Mov_ChainRewind
 wp1080_Mov_ChainStretch
 wp1080_Mov_Disappear
@@ -12004,7 +12005,6 @@ wp1080_Mov_WheelRoll
 wp1080_Wsh_AnchorSwing
 # 2286091125
 # 3004218396
-# 3301143985
 # 3632192613
 
 ### SFX NAMES (pl108f.bnk)
@@ -12216,10 +12216,12 @@ pl2010_Atk_ShieldAppear
 pl2010_Atk_ShieldBreak
 pl2010_Atk_SlashWaveFiring
 pl2010_Atk_Stomp
+pl2010_Atk_StompCharge
 pl2010_Atk_ThumpFallLand
 pl2010_Dmg_Down
 pl2010_Mov_ArmstepRun
 pl2010_Mov_Avoidance
+pl2010_Mov_FairyTimeEnd
 pl2010_Mov_FairyTimeStart
 pl2010_Mov_FootStep
 pl2010_Mov_FootstepRun
@@ -12240,10 +12242,8 @@ pl2010_voe_SubSpaceStart
 # 478536753
 # 838857939
 # 1038064118
-# 1127971021
 # 1679965157
 # 2374339221
-# 2603660489
 # 2759531396
 # 3788556227
 
@@ -13067,6 +13067,7 @@ em2610_vo_Atk_GroundBump
 em2610_vo_Atk_LangAtk
 em2610_vo_Atk_PresserKill
 em2610_vo_Atk_Shooting
+em2610_vo_Atk_Summons
 em2610_vo_Atk_Vacuum
 em2610_vo_Atk_VanishSee
 em2610_vo_Atk_WideFiring
@@ -13085,12 +13086,11 @@ em2610_vo_Dmg_Patience
 em2610_vo_Dmg_Tighten
 em2610_vo_Mov_Avoid
 em2610_vo_Mov_Jump
+em2610_vo_Mov_Step
 em2610_vo_Mov_Taunt
-# 889339312
 # 1109302053
 # 1494986498
 # 2594341786
-# 2642711898
 # 4239460110
 
 ### SFX NAMES (vo_em2610.bnk)
@@ -13328,6 +13328,8 @@ pl0000_vo_Atk_DS_DUS_em3040
 pl0000_vo_Atk_DS_DUS_em3050
 pl0000_vo_Atk_DS_DUS_em3060
 pl0000_vo_Atk_DS_DUS_em3070
+pl0000_vo_Atk_DS_DUS_em3080
+pl0000_vo_Atk_DS_DUS_em3090
 pl0000_vo_Atk_DS_DUS_em30a0
 pl0000_vo_Atk_DS_DUS_em30f0
 pl0000_vo_Atk_DS_R_A_em3050
@@ -13335,7 +13337,9 @@ pl0000_vo_Atk_DS_R_A_em3060
 pl0000_vo_Atk_DS_R_B_em3050
 pl0000_vo_Atk_DS_R_B_em3060
 pl0000_vo_Atk_DS_R_em3000
+pl0000_vo_Atk_DS_R_em3010
 pl0000_vo_Atk_DS_R_em3020
+pl0000_vo_Atk_DS_R_em3030
 pl0000_vo_Atk_DS_R_em3040
 pl0000_vo_Atk_DS_R_em3050
 pl0000_vo_Atk_DS_R_em3060
@@ -13352,6 +13356,7 @@ pl0000_vo_Atk_DS_RlK_em3010
 pl0000_vo_Atk_DS_RlK_em3020
 pl0000_vo_Atk_DS_RlK_em3030
 pl0000_vo_Atk_DS_RlK_em3040
+pl0000_vo_Atk_DS_RlK_em3050
 pl0000_vo_Atk_DS_RlK_em3060
 pl0000_vo_Atk_DS_RlK_em3070
 pl0000_vo_Atk_DS_RlK_em3080
@@ -13372,16 +13377,20 @@ pl0000_vo_Atk_DS_RlP_em30a0
 pl0000_vo_Atk_DS_RlP_em30f0
 pl0000_vo_Atk_DS_RlS_em3000
 pl0000_vo_Atk_DS_RlS_em3010
+pl0000_vo_Atk_DS_RlS_em3020
+pl0000_vo_Atk_DS_RlS_em3030
 pl0000_vo_Atk_DS_RlS_em3040
 pl0000_vo_Atk_DS_RlS_em3050
 pl0000_vo_Atk_DS_RlS_em3060
 pl0000_vo_Atk_DS_RlS_em3070
 pl0000_vo_Atk_DS_RlS_em3080
+pl0000_vo_Atk_DS_RlS_em3090
 pl0000_vo_Atk_DS_RlS_em30a0
 pl0000_vo_Atk_DS_RlS_em30f0
 pl0000_vo_Atk_DS_ZLJ_em3000
 pl0000_vo_Atk_DS_ZLJ_em3010
 pl0000_vo_Atk_DS_ZLJ_em3020
+pl0000_vo_Atk_DS_ZLJ_em3030
 pl0000_vo_Atk_DS_ZLJ_em3040
 pl0000_vo_Atk_DS_ZLJ_em3050
 pl0000_vo_Atk_DS_ZLJ_em3060
@@ -13411,6 +13420,7 @@ pl0000_vo_Atk_DS_ZLP_em3050
 pl0000_vo_Atk_DS_ZLP_em3060
 pl0000_vo_Atk_DS_ZLP_em3070
 pl0000_vo_Atk_DS_ZLP_em3080
+pl0000_vo_Atk_DS_ZLP_em3090
 pl0000_vo_Atk_DS_ZLP_em30a0
 pl0000_vo_Atk_DS_ZLP_em30f0
 pl0000_vo_Atk_DS_ZLS_em3000
@@ -13437,7 +13447,10 @@ pl0000_vo_Atk_LangFinH_SW
 pl0000_vo_Atk_LangFinI_SW
 pl0000_vo_Atk_LangFinJ_SW
 pl0000_vo_Atk_LangFinK_SW
+pl0000_vo_Atk_LangFinL_SW
 pl0000_vo_Atk_LangFinM_SW
+pl0000_vo_Atk_LangFinN_SW
+pl0000_vo_Atk_LangFinO_SW
 pl0000_vo_Atk_pl1000_CF_DUK_Chg_SW
 pl0000_vo_Atk_pl1000_CF_DUK_SW
 pl0000_vo_Atk_pl1000_CF_DUP_Chg_SW
@@ -13598,6 +13611,10 @@ pl0000_vo_Atk_pl10f0_Sp_Finish
 pl0000_vo_Atk_pl10f0_Sp_Start
 pl0000_vo_Atk_Summons_Baal
 pl0000_vo_Atk_Summons_Gomo
+pl0000_vo_Atk_Summons_labo
+pl0000_vo_Atk_Summons_phan
+pl0000_vo_Atk_Summons_Towe
+pl0000_vo_Atk_Summons_trai
 pl0000_vo_Atk_Torture
 pl0000_vo_Dmg_Burn
 pl0000_vo_Dmg_ComL
@@ -13637,6 +13654,7 @@ pl3050_vo_Atk_pl1070_Sp_Masquerade
 pl3050_vo_Atk_pl1070_Sp_StartA
 pl3050_vo_Atk_pl1070_Sp_Startb
 pl3050_vo_Atk_pl1070_Sp_StartC
+pl3200_vo_AllStop
 pl3200_vo_Atk_ComK_M
 pl3200_vo_Atk_CommonAtk_K
 pl3200_vo_Atk_CommonAtk_P
@@ -13649,41 +13667,23 @@ pl3200_vo_Dmg_ComL
 pl3200_vo_Dmg_ComM
 pl3200_vo_Dmg_ComS
 pl3200_vo_Dmg_Death
+pl3200_vo_Dmg_DemonBerserk
 pl3200_vo_Dmg_Dizzy
 pl3200_vo_Dmg_Down
 pl3200_vo_Dmg_LowLife
 pl3200_vo_Dmg_Numb
+pl3200_vo_Dmg_PreDeath
 pl3200_vo_Dmg_Tighten
 pl3200_vo_Mov_Jump
 pl3200_vo_Mov_LaughAvoid
-# 240317596
-# 273872866
-# 290128348
-# 724995713
-# 768865744
-# 1794244906
 # 1922280982
-# 1935955027
-# 1964410075
-# 2379634121
-# 2464654215
-# 2802284876
-# 2819062591
-# 2855404969
-# 2986838781
 # 3075792922
-# 3161786470
-# 3241659973
 # 3603332576
 # 3620924604
 # 3711291357
 # 3755145477
-# 3895108448
-# 3905358602
-# 3922136317
 # 4005529917
 # 4172072002
-# 4176377796
 
 ### SFX NAMES (vo_pl0000.bnk)
 SE_PG_Simple3D
@@ -13725,7 +13725,7 @@ SE_core_elevation
 SE_pl_DemonMasquerade
 
 ### VARIABLE NAMES (vo_pl0000.bnk)
-# 1344382391
+SE_Core_BattleMode
 # 2595839104
 
 ### VALUE NAMES (vo_pl0000.bnk)
@@ -13748,10 +13748,10 @@ pl0018_vo_Dmg_LowLife
 pl0018_vo_Mov_Anger
 pl0018_vo_Mov_DashBreath
 pl0018_vo_Mov_Jump
+pl0018_vo_Mov_Laugh
 pl0018_vo_Mov_RunBreath
+pl0018_vo_Mov_sigh
 pl0018_vo_Mov_Step
-# 286644431
-# 4108877293
 
 ### SFX NAMES (vo_pl0018.bnk)
 # 876709358
@@ -13807,6 +13807,7 @@ SE_pl_DemonMasquerade
 
 ### EVENT NAMES (vo_pl3000.bnk)
 pl3000_vo_Act_3GetItem
+pl3000_vo_Act_BulkheadOpen
 pl3000_vo_Act_BulkheadOperate
 pl3000_vo_Act_DemonPraise
 pl3000_vo_Act_EmDefeat
@@ -13850,6 +13851,7 @@ pl3000_vo_Atk_DS11_DevilTrain
 pl3000_vo_Atk_DS12_DevilRodin
 pl3000_vo_Atk_DS_DUK_em3000
 pl3000_vo_Atk_DS_DUK_em3010
+pl3000_vo_Atk_DS_DUK_em3020
 pl3000_vo_Atk_DS_DUK_em3030
 pl3000_vo_Atk_DS_DUK_em3040
 pl3000_vo_Atk_DS_DUK_em3050
@@ -13882,6 +13884,7 @@ pl3000_vo_Atk_DS_DUS_em3070
 pl3000_vo_Atk_DS_DUS_em3080
 pl3000_vo_Atk_DS_DUS_em3090
 pl3000_vo_Atk_DS_DUS_em30a0
+pl3000_vo_Atk_DS_DUS_em30f0
 pl3000_vo_Atk_DS_R_em3000
 pl3000_vo_Atk_DS_R_em3010
 pl3000_vo_Atk_DS_R_em3020
@@ -13889,19 +13892,25 @@ pl3000_vo_Atk_DS_R_em3030
 pl3000_vo_Atk_DS_R_em3040
 pl3000_vo_Atk_DS_R_em3050
 pl3000_vo_Atk_DS_R_em3060
+pl3000_vo_Atk_DS_R_em3070
+pl3000_vo_Atk_DS_R_em3080
+pl3000_vo_Atk_DS_R_em3090
 pl3000_vo_Atk_DS_R_em30a0
 pl3000_vo_Atk_DS_R_em30f0
 pl3000_vo_Atk_DS_RlK_em3000
+pl3000_vo_Atk_DS_RlK_em3010
 pl3000_vo_Atk_DS_RlK_em3020
 pl3000_vo_Atk_DS_RlK_em3030
 pl3000_vo_Atk_DS_RlK_em3040
 pl3000_vo_Atk_DS_RlK_em3050
 pl3000_vo_Atk_DS_RlK_em3060
+pl3000_vo_Atk_DS_RlK_em3070
 pl3000_vo_Atk_DS_RlK_em3080
 pl3000_vo_Atk_DS_RlK_em3090
 pl3000_vo_Atk_DS_RlK_em30a0
 pl3000_vo_Atk_DS_RlK_em30f0
 pl3000_vo_Atk_DS_RlP_em3000
+pl3000_vo_Atk_DS_RlP_em3010
 pl3000_vo_Atk_DS_RlP_em3020
 pl3000_vo_Atk_DS_RlP_em3030
 pl3000_vo_Atk_DS_RlP_em3040
@@ -13918,9 +13927,11 @@ pl3000_vo_Atk_DS_RlS_em3020
 pl3000_vo_Atk_DS_RlS_em3030
 pl3000_vo_Atk_DS_RlS_em3040
 pl3000_vo_Atk_DS_RlS_em3050
+pl3000_vo_Atk_DS_RlS_em3060
 pl3000_vo_Atk_DS_RlS_em3070
 pl3000_vo_Atk_DS_RlS_em3080
 pl3000_vo_Atk_DS_RlS_em3090
+pl3000_vo_Atk_DS_RlS_em30a0
 pl3000_vo_Atk_DS_RlS_em30f0
 pl3000_vo_Atk_DS_ZLJ_em3000
 pl3000_vo_Atk_DS_ZLJ_em3010
@@ -13928,6 +13939,7 @@ pl3000_vo_Atk_DS_ZLJ_em3020
 pl3000_vo_Atk_DS_ZLJ_em3030
 pl3000_vo_Atk_DS_ZLJ_em3040
 pl3000_vo_Atk_DS_ZLJ_em3050
+pl3000_vo_Atk_DS_ZLJ_em3060
 pl3000_vo_Atk_DS_ZLJ_em3070
 pl3000_vo_Atk_DS_ZLJ_em3080
 pl3000_vo_Atk_DS_ZLJ_em3090
@@ -13937,6 +13949,7 @@ pl3000_vo_Atk_DS_ZLK_em3000
 pl3000_vo_Atk_DS_ZLK_em3010
 pl3000_vo_Atk_DS_ZLK_em3020
 pl3000_vo_Atk_DS_ZLK_em3030
+pl3000_vo_Atk_DS_ZLK_em3040
 pl3000_vo_Atk_DS_ZLK_em3050
 pl3000_vo_Atk_DS_ZLK_em3060
 pl3000_vo_Atk_DS_ZLK_em3070
@@ -13948,19 +13961,25 @@ pl3000_vo_Atk_DS_ZLP_em3000
 pl3000_vo_Atk_DS_ZLP_em3010
 pl3000_vo_Atk_DS_ZLP_em3020
 pl3000_vo_Atk_DS_ZLP_em3030
+pl3000_vo_Atk_DS_ZLP_em3040
+pl3000_vo_Atk_DS_ZLP_em3050
 pl3000_vo_Atk_DS_ZLP_em3060
 pl3000_vo_Atk_DS_ZLP_em3070
 pl3000_vo_Atk_DS_ZLP_em3080
 pl3000_vo_Atk_DS_ZLP_em3090
 pl3000_vo_Atk_DS_ZLP_em30a0
+pl3000_vo_Atk_DS_ZLP_em30f0
 pl3000_vo_Atk_DS_ZLS_em3000
 pl3000_vo_Atk_DS_ZLS_em3010
 pl3000_vo_Atk_DS_ZLS_em3020
 pl3000_vo_Atk_DS_ZLS_em3030
+pl3000_vo_Atk_DS_ZLS_em3040
+pl3000_vo_Atk_DS_ZLS_em3050
 pl3000_vo_Atk_DS_ZLS_em3060
 pl3000_vo_Atk_DS_ZLS_em3070
 pl3000_vo_Atk_DS_ZLS_em3080
 pl3000_vo_Atk_DS_ZLS_em3090
+pl3000_vo_Atk_DS_ZLS_em30a0
 pl3000_vo_Atk_DS_ZLS_em30f0
 pl3000_vo_Atk_DuctStealthKill
 pl3000_vo_Atk_Faintness
@@ -13975,7 +13994,10 @@ pl3000_vo_Atk_LangFinH_SW
 pl3000_vo_Atk_LangFinI_SW
 pl3000_vo_Atk_LangFinJ_SW
 pl3000_vo_Atk_LangFinK_SW
+pl3000_vo_Atk_LangFinL_SW
 pl3000_vo_Atk_LangFinM_SW
+pl3000_vo_Atk_LangFinN_SW
+pl3000_vo_Atk_LangFinO_SW
 pl3000_vo_Atk_pl1000_CF_DUK_Chg_SW
 pl3000_vo_Atk_pl1000_CF_DUK_SW
 pl3000_vo_Atk_pl1000_CF_DUP_Chg_SW
@@ -14015,15 +14037,18 @@ pl3000_vo_Atk_pl1020_CF_SLong_SW
 pl3000_vo_Atk_pl1020_CFA_SW
 pl3000_vo_Atk_pl1020_CFB_SW
 pl3000_vo_Atk_pl1020_Sp_Start
+pl3000_vo_Atk_pl1020_Sp_Storm
 pl3000_vo_Atk_pl1030_CF_DUK_SW
 pl3000_vo_Atk_pl1030_CF_DUP_SW
 pl3000_vo_Atk_pl1030_CF_JP_SW
 pl3000_vo_Atk_pl1030_CF_RDK_SW
 pl3000_vo_Atk_pl1030_CF_RlK_SW
 pl3000_vo_Atk_pl1030_CF_RlP_SW
+pl3000_vo_Atk_pl1030_CF_RlS_SW
 pl3000_vo_Atk_pl1030_CF_RUK_SW
 pl3000_vo_Atk_pl1030_Sp_Finish
 pl3000_vo_Atk_pl1030_Sp_IvyStretch
+pl3000_vo_Atk_pl1030_Sp_Masquerade
 pl3000_vo_Atk_pl1030_Sp_Poison
 pl3000_vo_Atk_pl1030_Sp_Start
 pl3000_vo_Atk_pl1040_CF
@@ -14031,6 +14056,7 @@ pl3000_vo_Atk_pl1040_CF_DUK_SW
 pl3000_vo_Atk_pl1040_CF_DUP_SW
 pl3000_vo_Atk_pl1040_CF_JP_SW
 pl3000_vo_Atk_pl1040_CF_RDK_SW
+pl3000_vo_Atk_pl1040_CF_RlK_SW
 pl3000_vo_Atk_pl1040_CF_RlP_SW
 pl3000_vo_Atk_pl1040_CF_RUK_SW
 pl3000_vo_Atk_pl1040_CF_RUP_SW
@@ -14059,15 +14085,18 @@ pl3000_vo_Atk_pl1060_CF_SLong_SW
 pl3000_vo_Atk_pl1060_CF_SW
 pl3000_vo_Atk_pl1060_CF_SW_b
 pl3000_vo_Atk_pl1060_CF_SW_C
+pl3000_vo_Atk_pl1060_Sp_Run
 pl3000_vo_Atk_pl1060_Sp_Start
 pl3000_vo_Atk_pl1070_CF_DUK_Chg_SW
 pl3000_vo_Atk_pl1070_CF_DUK_SW
 pl3000_vo_Atk_pl1070_CF_DUP_SW
 pl3000_vo_Atk_pl1070_CF_JP_SW
+pl3000_vo_Atk_pl1070_CF_rdK_SW
 pl3000_vo_Atk_pl1070_CF_RDP_SW
 pl3000_vo_Atk_pl1070_CF_RlK_SW
 pl3000_vo_Atk_pl1070_CF_RlP_SW
 pl3000_vo_Atk_pl1070_CF_RlS_SW
+pl3000_vo_Atk_pl1070_CF_rUK_SW
 pl3000_vo_Atk_pl1070_CF_RUP_SW
 pl3000_vo_Atk_pl1070_CF_SW
 pl3000_vo_Atk_pl1070_Sp_Finish
@@ -14078,6 +14107,7 @@ pl3000_vo_Atk_pl1070_Sp_StartA
 pl3000_vo_Atk_pl1070_Sp_StartB
 pl3000_vo_Atk_pl1070_Sp_StartC
 pl3000_vo_Atk_pl1080_CF_DUK_SW
+pl3000_vo_Atk_pl1080_CF_DuP_SW
 pl3000_vo_Atk_pl1080_CF_JP_SW
 pl3000_vo_Atk_pl1080_CF_RDK_SW
 pl3000_vo_Atk_pl1080_CF_RDP_SW
@@ -14094,6 +14124,7 @@ pl3000_vo_Atk_pl1090_CF_DUP_Chg_SW
 pl3000_vo_Atk_pl1090_CF_DUP_SW
 pl3000_vo_Atk_pl1090_CF_JP_SW
 pl3000_vo_Atk_pl1090_CF_RlK_SW
+pl3000_vo_Atk_pl1090_CF_RlP_SW
 pl3000_vo_Atk_pl1090_CF_RlS_SW
 pl3000_vo_Atk_pl1090_CFA_SW
 pl3000_vo_Atk_pl1090_CFB_SW
@@ -14111,10 +14142,13 @@ pl3000_vo_Atk_pl10a0_CF_SW
 pl3000_vo_Atk_pl10a0_Sp_Finish
 pl3000_vo_Atk_pl10a0_Sp_PreStart
 pl3000_vo_Atk_pl10a0_Sp_start
+pl3000_vo_Atk_pl10f0_CF_DuK_SW
 pl3000_vo_Atk_pl10f0_CF_DUP_SW
+pl3000_vo_Atk_pl10f0_CF_rdK_SW
 pl3000_vo_Atk_pl10f0_CF_RDP_SW
 pl3000_vo_Atk_pl10f0_CF_RlK_SW
 pl3000_vo_Atk_pl10f0_CF_RlP_SW
+pl3000_vo_Atk_pl10f0_CF_RlS_SW
 pl3000_vo_Atk_pl10f0_CF_RUK_SW
 pl3000_vo_Atk_pl10f0_CF_RUP_SW
 pl3000_vo_Atk_pl10f0_Sp_Finish
@@ -14122,6 +14156,11 @@ pl3000_vo_Atk_pl10f0_Sp_Start
 pl3000_vo_Atk_ShowerKill
 pl3000_vo_Atk_Summons_Baal
 pl3000_vo_Atk_Summons_Gomo
+pl3000_vo_Atk_Summons_labo
+pl3000_vo_Atk_Summons_phan
+pl3000_vo_Atk_Summons_Towe
+pl3000_vo_Atk_Summons_trai
+pl3000_vo_Atk_Torture
 pl3000_vo_Dmg_ComL
 pl3000_vo_Dmg_Comm
 pl3000_vo_Dmg_ComS
@@ -14139,68 +14178,29 @@ pl3000_vo_Mov_LowMagic
 pl3000_vo_Mov_MagicFull
 pl3000_vo_Mov_NotSummons
 pl3000_vo_Mov_Restroom
+pl3000_vo_Mov_shortTaunt
 pl3000_vo_Mov_Shower
 pl3000_vo_Mov_TrueWitchEscape
 pl3000_vo_Mov_WaitAction
 pl3000_vo_Mov_WaitActionA
 pl3000_vo_Mov_WaitActionc
 pl3000_vo_Mov_WitchEscape
-# 340478
-# 29060699
-# 47358951
-# 64954550
-# 124370876
-# 234988754
 # 332052001
-# 389572376
-# 639096066
 # 772322504
 # 906543409
-# 911719098
 # 1056262080
-# 1151254140
-# 1197758082
-# 1452665931
 # 1677364268
-# 1720685980
-# 1759618556
-# 1808908208
-# 1833089804
-# 1839684632
-# 1850684972
-# 1867462559
-# 1904545788
-# 1909573826
-# 1921323375
-# 1925924106
-# 1968128273
-# 2125245356
 # 2287195197
-# 2319582183
 # 2504813003
-# 2647361755
-# 2733223079
 # 3072823982
-# 3120636054
-# 3137413641
-# 3154596419
 # 3190220752
 # 3276097896
 # 3276098302
-# 3280310482
-# 3293515043
 # 3415429760
-# 3459172664
-# 3750122779
 # 3763933291
 # 3819162179
-# 3845704381
-# 3959089697
-# 3991208268
 # 4043768394
-# 4188429543
 # 4202793877
-# 4224354521
 
 ### SFX NAMES (vo_pl3000.bnk)
 SE_PG_Simple3D
@@ -14226,7 +14226,7 @@ SE_core_elevation
 SE_pl_DemonMasquerade
 
 ### VARIABLE NAMES (vo_pl3000.bnk)
-# 1344382391
+SE_Core_BattleMode
 # 2595839104
 # 745837934
 
@@ -14390,6 +14390,7 @@ pl3100_vo_Mov_BeastDeath
 pl3100_vo_Mov_BeastPinch
 pl3100_vo_Mov_DashBreath
 pl3100_vo_Mov_Destination
+pl3100_vo_Mov_fairyEnd
 pl3100_vo_Mov_HitWitchEscape
 pl3100_vo_Mov_Jump
 pl3100_vo_Mov_LongTaunt
@@ -14409,7 +14410,6 @@ pl3100_vo_Mov_WitchEscape
 # 849383504
 # 849383505
 # 1806095993
-# 2233819695
 # 2874541952
 
 ### SFX NAMES (vo_pl3100.bnk)
@@ -14441,7 +14441,7 @@ SE_core_elevation
 SE_pl_DemonMasquerade
 
 ### VARIABLE NAMES (vo_pl3100.bnk)
-# 1344382391
+SE_Core_BattleMode
 
 ### VALUE NAMES (vo_pl3100.bnk)
 none
@@ -14591,13 +14591,13 @@ SE_core_elevation
 
 ### EVENT NAMES (wp0400.bnk)
 wp0400_Atk_KeySwordGroundImp
+wp0400_Atk_KeySwordStingImp
+wp0400_Atk_KeySwordStingWsh
 wp0400_Atk_KeySwordSwing
 wp0400_Mov_KeyHoleBlink
 wp0400_Mov_KeySwordInsert
 wp0400_Mov_KeySwordTurn
 wp0400_Mov_KeySwordVanish
-# 1922223177
-# 2154152701
 
 ### SFX NAMES (wp0400.bnk)
 SE_PG_Simple3D
@@ -14608,8 +14608,8 @@ SE_core_elevation
 
 ### EVENT NAMES (wp2000.bnk)
 wp2000_Atk_ArrowExp
+wp2000_Atk_Arrowpiercing
 wp2000_Atk_ArrowShortShot
-# 2070327450
 # 3325974608
 
 ### EVENT NAMES (wp2010.bnk)
@@ -14715,6 +14715,7 @@ wp3100_Atk_HandSideSwing
 wp3100_Atk_HandStomp
 wp3100_Atk_HandUpper
 wp3100_Atk_SpitCharge
+wp3100_Atk_SpitExplosion
 wp3100_Atk_SpitFiring
 wp3100_Atk_SwingFinish
 wp3100_Atk_SwordRollingWsh
@@ -14731,7 +14732,6 @@ wp3100_Mov_StickSword
 wp3100_Mov_SwordBrim
 wp3100_Mov_ThrowSword
 # 555841646
-# 2054655017
 
 ### SFX NAMES (wp3100.bnk)
 SE_PG_Simple3D
@@ -14751,9 +14751,11 @@ Stop_z1000_Mov_SlideLp
 Stop_z1000_Mov_TrainAmbi
 z1000_Mov_BuildingBreak
 z1000_Mov_BuildingDown
+z1000_Mov_BuildingSlideLp
 z1000_Mov_BuildingWaterDown
 z1000_Mov_DiveIn
 z1000_Mov_DiveOut
+z1000_Mov_ShipJump
 z1000_Mov_ShipLp
 z1000_Mov_ShipSlide
 z1000_Mov_SlideLp
@@ -14765,9 +14767,7 @@ z1000_Mov_TrainBreak
 # 1686966744
 # 2049337296
 # 2190017256
-# 2669911047
 # 3293432163
-# 4091550986
 # 4277893492
 
 ### SFX NAMES (z1000.bnk)
@@ -15413,7 +15413,7 @@ SE_RoomSide
 # 454610497
 
 ### VARIABLE NAMES (z220a.bnk)
-# 2681949582
+SE_Core_VerseState
 # 3743606424
 
 ### VALUE NAMES (z220a.bnk)
@@ -15702,7 +15702,7 @@ z3806_Mov_VanishChase_loop
 # 676643041
 
 ### VARIABLE NAMES (z3806.bnk)
-# 2681949582
+SE_Core_VerseState
 
 ### VALUE NAMES (z3806.bnk)
 SE01_In
@@ -15741,7 +15741,7 @@ SE_z3201_WaterfallSubtract
 
 ### VARIABLE NAMES (z3fff.bnk)
 SE_ba_spin
-# 2681949582
+SE_Core_VerseState
 
 ### VALUE NAMES (z3fff.bnk)
 frame_off
@@ -16081,9 +16081,9 @@ SE_z4fff_WarAmb_Subtract
 SE_ba_Collision_Car
 SE_core_BldgBreakCount
 SE_core_FloorCollisionType
+SE_Core_VerseState
 SE_z4200_France_States
 # 1291747938
-# 2681949582
 
 ### VALUE NAMES (z4fff.bnk)
 _1
@@ -16156,8 +16156,8 @@ SE10_tree
 Stop_z5002_Mov_DarkWindLp
 Stop_z5002_Mov_SunnyWindLp
 z5002_Mov_DarkWindLp
+z5002_Mov_DarkWindThunder
 z5002_Mov_SunnyWindLp
-# 4126700814
 
 ### VARIABLE NAMES (z5002.bnk)
 SE_p500_DarkWind
@@ -16370,6 +16370,7 @@ zafff_Dmg_KrakenSTGBreak
 zafff_Mov_AbyssFallLp
 zafff_Mov_BaseWaveLp
 zafff_Mov_BigBuildingBreak
+zafff_Mov_BigBuildingDown
 zafff_Mov_OnShipWave
 zafff_Mov_SceneChangeWave
 zafff_Mov_ShipSplash
@@ -16379,7 +16380,6 @@ zafff_Mov_ThuderRain
 # 933452382
 # 933452383
 # 2404211790
-# 3515623672
 
 ### RTPC/GAME-VARIABLE NAMES (zafff.bnk)
 # 2654288125
@@ -16431,3 +16431,4 @@ zc201_Mov_CS_PhotoAppear
 #687838275   : bh3200_FilterOut
 #ot_race_Bullet_Fly_Loop
 #3560413474  : BGM_gallery_bt_superior_3_play
+#BGM_Verse_bt_fathier

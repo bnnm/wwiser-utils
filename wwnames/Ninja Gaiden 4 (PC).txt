@@ -9781,3 +9781,6 @@ se_azimuth_amb
 #1915937853  : bt_rehabcure
 #ot_e3_fade_stinger_start #ko
 #ot_e3_fade_stinger
+
+4144540565  : wp0060_KillConfirm_a_legOff
+3709910004  : wp0061_KillConfirm_c_legOff

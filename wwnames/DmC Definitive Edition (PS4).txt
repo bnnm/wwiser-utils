@@ -10388,3 +10388,4 @@ vortexvo_RTPC
 #1479468681  : Play_stinger_moderator_loop
 #3576764175  : sktest
 #41722817    : Play_tanker_glass_crack
+3693902153  : Play_HitStopTest

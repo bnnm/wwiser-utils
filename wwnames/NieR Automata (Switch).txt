@@ -14884,3 +14884,11 @@ Rank_5to6
 #1457584496  : c21_reversepowerup
 #4205684356  : c23_scrap_car
 #760891420   : Flex_EMP_2
+
+
+2070563359  : BGM_Battle_Desert1_CountDown
+2659149305  : BGM_Battle_Desert1_End
+2607808794  : BGM_Battle_Desert1_Start
+3868655736  : BGM_Battle_Forest3_Start
+3882071578  : SE_r120_FactoryDoor
+2927384304  : ba0108_Mov_LiftloopV

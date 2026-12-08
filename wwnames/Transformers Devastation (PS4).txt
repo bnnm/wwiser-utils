@@ -5411,3 +5411,9 @@ gallery_pl0110_03
 1137314744  : SE_LoPass
 #1031836726  : SE_DestronJet_Red_A
 #1031836725  : SE_DestronJet_Red_B
+
+1014197064  : core_SpecialTelegraph
+449167073   : wp0087_BombTimer
+763130362   : em0004_GL_ProwrestlingWhoosh
+2146703568  : pl0004_GL_ProwrestlingWhoosh
+200359959   : core_MeleeTelegraph

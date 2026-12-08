@@ -4122,3 +4122,5 @@ event_volume
 ### RTPC/GAME-VARIABLE NAMES (langs/90224061.bnk: env_secret_area_wormhole_VO)
 vortexvo_RTPC
 
+441522663   : meterMeter
+3693902153  : Play_HitStopTest
